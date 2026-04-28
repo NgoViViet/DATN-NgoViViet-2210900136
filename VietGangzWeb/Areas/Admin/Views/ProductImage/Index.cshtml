@@ -1,0 +1,53 @@
+﻿@model IEnumerable<VietGangzWeb.Models.ProductImage>
+
+@{
+    ViewData["Title"] = "Thư viện ảnh: " + ViewBag.ProductName;
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container mt-4">
+    <h2>Thư viện ảnh: <span class="text-primary fw-bold">@ViewBag.ProductName</span></h2>
+    <a href="/Admin/Product" class="btn btn-secondary mb-4"><i class="bi bi-arrow-left"></i> Quay lại danh sách Sản phẩm</a>
+
+    <div class="card shadow-sm mb-4">
+        <div class="card-header bg-dark text-white">
+            <h5 class="mb-0">Tải ảnh mới lên</h5>
+        </div>
+        <div class="card-body">
+            <form action="/Admin/ProductImage/Upload" method="post" enctype="multipart/form-data" class="d-flex align-items-center">
+                <input type="hidden" name="productId" value="@ViewBag.ProductId" />
+
+                <input type="file" name="file" class="form-control me-3" accept="image/*" required />
+                <button type="submit" class="btn btn-success text-nowrap">Tải ảnh lên</button>
+            </form>
+        </div>
+    </div>
+
+    <hr />
+
+    <h4 class="mb-3">Danh sách ảnh hiện tại</h4>
+    <div class="row">
+        @if (Model != null && Model.Any())
+        {
+            foreach (var img in Model)
+            {
+                <div class="col-md-3 mb-4">
+                    <div class="card shadow-sm h-100">
+                        <img src="@img.ImageUrl" class="card-img-top" alt="Product Image" style="height: 250px; object-fit: cover;">
+                        <div class="card-footer text-center bg-white border-top-0">
+                            <a href="#" class="btn btn-sm btn-outline-danger w-100">Xóa ảnh</a>
+                        </div>
+                    </div>
+                </div>
+            }
+        }
+        else
+        {
+            <div class="col-12">
+                <div class="alert alert-warning text-center">
+                    Sản phẩm này chưa có hình ảnh nào. Hãy chọn file và tải lên nhé!
+                </div>
+            </div>
+        }
+    </div>
+</div>

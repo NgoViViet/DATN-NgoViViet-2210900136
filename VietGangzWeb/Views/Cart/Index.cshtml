@@ -1,0 +1,131 @@
+﻿@model IEnumerable<VietGangzWeb.Models.CartItem>
+
+@{
+    ViewData["Title"] = "Giỏ hàng của bạn";
+}
+
+<div class="container py-5 my-5">
+    @* --- ĐÃ FIX: Đổi text-white thành text-dark --- *@
+    <h2 class="fw-bold text-dark text-uppercase border-bottom border-danger border-3 pb-3 mb-4">
+        <i class="bi bi-cart3 me-2 text-danger"></i> Giỏ Hàng Của Bạn
+    </h2>
+
+    @if (Model != null && Model.Any())
+    {
+        <div class="row g-4">
+            <div class="col-lg-8">
+                <div class="card bg-dark text-white border-secondary rounded-0 shadow-sm">
+                    <div class="card-body p-0">
+                        <div class="table-responsive">
+                            <table class="table table-dark table-hover align-middle text-center mb-0 custom-table">
+                                <thead class="table-active text-uppercase text-muted" style="font-size: 0.9rem;">
+                                    <tr>
+                                        <th class="py-3 text-start ps-4">Sản phẩm</th>
+                                        <th class="py-3">Đơn giá</th>
+                                        <th class="py-3">Số lượng</th>
+                                        <th class="py-3">Tạm tính</th>
+                                        <th class="py-3"></th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    @foreach (var item in Model)
+                                    {
+                                        <tr class="border-secondary">
+                                            <td class="text-start ps-4 py-3">
+                                                <div class="d-flex align-items-center">
+                                                    <img src="@item.ImageUrl" alt="@item.ProductName" class="border border-secondary bg-black" style="width: 70px; height: 70px; object-fit: cover;">
+                                                    <div class="ms-3">
+                                                        <h6 class="fw-bold mb-1 text-uppercase text-truncate" style="max-width: 200px;" title="@item.ProductName">
+                                                            @item.ProductName
+                                                        </h6>
+                                                    </div>
+                                                </div>
+                                            </td>
+
+                                            <td class="align-middle">
+                                                <h6 class="text-danger fw-bold mb-0">@item.Price.ToString("N0") đ</h6>
+                                                <span class="badge bg-danger mt-1" style="font-size: 0.65rem;">GIÁ ƯU ĐÃI</span>
+                                            </td>
+
+                                            <td>
+                                                <span class="badge bg-secondary fs-6 rounded-0 px-3 py-2">@item.Quantity</span>
+                                            </td>
+
+                                            <td class="text-warning fw-bold fs-5">@item.Total.ToString("N0") đ</td>
+
+                                            <td>
+                                                <form asp-controller="Cart" asp-action="RemoveFromCart" method="post" class="m-0">
+                                                    <input type="hidden" name="productId" value="@item.ProductId" />
+                                                    <button type="submit" class="btn btn-outline-danger btn-sm rounded-0 border-0" title="Xóa khỏi giỏ">
+                                                        <i class="bi bi-trash-fill fs-5"></i>
+                                                    </button>
+                                                </form>
+                                            </td>
+                                        </tr>
+                                    }
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-4">
+                    @* --- ĐÃ FIX: Đổi màu nút để nhìn thấy trên nền trắng --- *@
+                    <a asp-controller="Home" asp-action="Index" class="btn btn-outline-dark rounded-0 fw-bold px-4 py-2 text-uppercase">
+                        <i class="bi bi-arrow-left me-2"></i> Tiếp tục mua sắm
+                    </a>
+                </div>
+            </div>
+
+            <div class="col-lg-4">
+                <div class="card bg-black text-white border-secondary rounded-0 shadow-lg sticky-top" style="top: 20px;">
+                    <div class="card-body p-4">
+                        <h4 class="fw-bold text-uppercase border-bottom border-secondary pb-3 mb-4">Tóm tắt đơn hàng</h4>
+
+                        <div class="d-flex justify-content-between mb-3">
+                            <span class="text-muted">Tổng số lượng:</span>
+                            <span class="fw-bold fs-5">@Model.Sum(x => x.Quantity) món</span>
+                        </div>
+
+                        <div class="d-flex justify-content-between mb-4 pb-4 border-bottom border-secondary">
+                            <span class="text-muted">Phí giao hàng:</span>
+                            <span class="text-success fw-bold">Miễn phí</span>
+                        </div>
+
+                        <div class="d-flex justify-content-between mb-4">
+                            <span class="fw-bold text-uppercase fs-5">Tổng cộng:</span>
+                            <span class="text-danger fw-bold fs-3">@Model.Sum(x => x.Total).ToString("N0") đ</span>
+                        </div>
+
+                        <a asp-controller="Checkout" asp-action="Index" class="btn btn-danger w-100 fw-bold py-3 fs-5 rounded-0 text-uppercase shadow">
+                            Tiến hành Thanh toán <i class="bi bi-arrow-right ms-2"></i>
+                        </a>
+
+                        <div class="mt-4 text-center">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Stripe_Logo%2C_revised_2016.svg/2560px-Stripe_Logo%2C_revised_2016.svg.png" height="25" class="opacity-50" alt="Payment Methods">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    }
+    else
+    {
+        <div class="text-center py-5 my-5 bg-dark border border-secondary rounded-0 shadow">
+            <i class="bi bi-cart-x text-muted mb-4 d-block" style="font-size: 6rem;"></i>
+            <h3 class="text-white fw-bold mb-3 text-uppercase">Giỏ hàng của bạn đang trống</h3>
+            <p class="text-muted fs-5 mb-4">Chưa có sản phẩm nào trong giỏ. Hãy dạo một vòng và chọn cho mình những món đồ cực chất nhé!</p>
+            <a asp-controller="Home" asp-action="Index" class="btn btn-danger btn-lg rounded-0 fw-bold px-5 py-3 text-uppercase shadow">
+                ĐI MUA SẮM NGAY
+            </a>
+        </div>
+    }
+</div>
+
+<style>
+    /* Ẩn viền thừa của table trong giao diện tối */
+    .custom-table > :not(caption) > * > * {
+        background-color: transparent !important;
+        border-bottom-color: #333 !important;
+    }
+</style>

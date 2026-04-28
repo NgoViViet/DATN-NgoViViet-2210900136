@@ -1,0 +1,118 @@
+﻿@{
+    ViewData["Title"] = "Bảng điều khiển Admin";
+    Layout = "~/Areas/Admin/Views/Shared/_Layout.cshtml"; // Trỏ đúng về Layout Admin
+}
+
+<div class="container-fluid pt-4 px-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2 class="text-danger fw-bold text-uppercase mb-0">
+            <i class="bi bi-speedometer2 me-2"></i> Tổng Quan VietGangz
+        </h2>
+        <span class="text-muted"><i class="bi bi-calendar-event me-1"></i> Hôm nay: @DateTime.Now.ToString("dd/MM/yyyy")</span>
+    </div>
+
+    <div class="row g-4">
+        @* TỔNG DOANH THU *@
+        <div class="col-sm-6 col-xl-3">
+            <div class="card bg-dark border-danger border-2 border-start-0 border-end-0 border-top-0 h-100 shadow rounded-0">
+                <div class="card-body p-4 d-flex align-items-center justify-content-between">
+                    <div>
+                        <p class="text-uppercase text-muted fw-bold mb-1" style="letter-spacing: 1px;">Doanh Thu</p>
+                        <h3 class="text-danger fw-bold mb-0">
+                            @if (ViewBag.TotalRevenue != null)
+                            {
+                                @(((decimal)ViewBag.TotalRevenue).ToString("N0")) <span class="fs-6 text-muted">đ</span>
+                            }
+                            else
+                            {
+                                <span>0 <span class="fs-6 text-muted">đ</span></span>
+                            }
+                        </h3>
+                    </div>
+                    <div class="rounded-circle bg-danger bg-opacity-10 p-3">
+                        <i class="bi bi-wallet2 fs-2 text-danger"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        @* TỔNG ĐƠN HÀNG *@
+        <div class="col-sm-6 col-xl-3">
+            <div class="card bg-dark border-light border-2 border-start-0 border-end-0 border-top-0 h-100 shadow rounded-0">
+                <div class="card-body p-4 d-flex align-items-center justify-content-between">
+                    <div>
+                        <p class="text-uppercase text-muted fw-bold mb-1" style="letter-spacing: 1px;">Tổng Đơn</p>
+                        <h3 class="text-white fw-bold mb-0">@(ViewBag.TotalOrders ?? 0)</h3>
+                    </div>
+                    <div class="rounded-circle bg-light bg-opacity-10 p-3">
+                        <i class="bi bi-box-seam fs-2 text-light"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        @* ĐƠN CHỜ XỬ LÝ *@
+        <div class="col-sm-6 col-xl-3">
+            <div class="card bg-dark border-warning border-2 border-start-0 border-end-0 border-top-0 h-100 shadow rounded-0">
+                <div class="card-body p-4 d-flex align-items-center justify-content-between">
+                    <div>
+                        <p class="text-uppercase text-muted fw-bold mb-1" style="letter-spacing: 1px;">Chờ Xử Lý</p>
+                        <h3 class="text-warning fw-bold mb-0">@(ViewBag.PendingOrders ?? 0)</h3>
+                    </div>
+                    <div class="rounded-circle bg-warning bg-opacity-10 p-3">
+                        <i class="bi bi-hourglass-split fs-2 text-warning"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        @* TỔNG KHÁCH HÀNG *@
+        <div class="col-sm-6 col-xl-3">
+            <div class="card bg-dark border-info border-2 border-start-0 border-end-0 border-top-0 h-100 shadow rounded-0">
+                <div class="card-body p-4 d-flex align-items-center justify-content-between">
+                    <div>
+                        <p class="text-uppercase text-muted fw-bold mb-1" style="letter-spacing: 1px;">Khách Hàng</p>
+                        <h3 class="text-info fw-bold mb-0">@(ViewBag.TotalCustomers ?? 0)</h3>
+                    </div>
+                    <div class="rounded-circle bg-info bg-opacity-10 p-3">
+                        <i class="bi bi-people fs-2 text-info"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    @* Vùng cho Biểu đồ (Tính năng mở rộng trong tương lai) *@
+    <div class="row mt-4">
+        <div class="col-12">
+            <div class="card bg-dark border-secondary shadow rounded-0">
+                <div class="card-header border-secondary bg-black py-3">
+                    <h6 class="mb-0 text-uppercase text-white fw-bold"><i class="bi bi-graph-up text-danger me-2"></i> Hoạt động gần đây</h6>
+                </div>
+                <div class="card-body p-5 text-center">
+                    <i class="bi bi-activity text-muted mb-3" style="font-size: 3rem;"></i>
+                    <p class="text-secondary mb-0">Tính năng biểu đồ doanh thu đang được cập nhật...</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="mt-5 text-center pb-4">
+        <hr class="border-secondary mb-4" />
+        <p class="text-muted small text-uppercase fw-bold" style="letter-spacing: 2px;">
+            Hệ thống quản trị <span class="text-danger">VietGangz v1.0</span> - Chúc bạn một ngày chốt đơn mỏi tay!
+        </p>
+    </div>
+</div>
+
+<style>
+    /* Hiệu ứng mượt mà khi hover vào các khối thống kê */
+    .card {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5) !important;
+        }
+</style>

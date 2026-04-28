@@ -1,0 +1,132 @@
+﻿@model IEnumerable<VietGangzWeb.Models.Product>
+
+@{
+    ViewData["Title"] = "Quản lý Sản phẩm";
+    Layout = "~/Areas/Admin/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container-fluid pt-4">
+    <div class="card bg-secondary text-white border-0 shadow-lg rounded-0">
+
+        <div class="card-header border-bottom border-dark bg-black py-3 d-flex justify-content-between align-items-center">
+            <h5 class="mb-0 text-uppercase text-danger fw-bold">
+                <i class="bi bi-box-seam me-2"></i> Danh Sách Sản Phẩm
+            </h5>
+            @* Dùng Tag Helper để link luôn đúng *@
+            <a asp-area="Admin" asp-controller="Product" asp-action="Create" class="btn btn-danger fw-bold rounded-0 text-uppercase px-4 shadow-sm">
+                <i class="bi bi-plus-lg me-2"></i> Thêm Mới
+            </a>
+        </div>
+
+        <div class="card-body p-0">
+            <div class="table-responsive">
+                <table class="table table-dark table-hover align-middle text-center mb-0 custom-table">
+                    <thead class="text-uppercase text-muted" style="font-size: 0.85rem; background-color: #151515;">
+                        <tr>
+                            <th class="py-3 text-start ps-4 border-bottom-0">Sản Phẩm</th>
+                            <th class="py-3 border-bottom-0">Danh Mục</th>
+                            <th class="py-3 text-end pe-4 border-bottom-0">Giá Bán</th>
+                            <th class="py-3 border-bottom-0">Kho</th>
+                            <th class="py-3 border-bottom-0">Thao Tác</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @if (Model != null && Model.Any())
+                        {
+                            foreach (var item in Model)
+                            {
+                                <tr class="border-dark">
+                                    <td class="text-start ps-4 py-3">
+                                        <div class="d-flex align-items-center">
+                                            <div class="bg-black border border-dark p-1" style="width: 60px; height: 60px;">
+                                                @if (!string.IsNullOrEmpty(item.ImageUrl))
+                                                {
+                                                    <img src="@item.ImageUrl" class="w-100 h-100" style="object-fit: cover;" alt="@item.Name" />
+                                                }
+                                                else if (item.ProductImages != null && item.ProductImages.Any())
+                                                {
+                                                    var firstImg = item.ProductImages.FirstOrDefault();
+                                                    <img src="@firstImg.ImageUrl" class="w-100 h-100" style="object-fit: cover;" alt="@item.Name" />
+                                                }
+                                                else
+                                                {
+                                                    <div class="w-100 h-100 d-flex justify-content-center align-items-center text-muted" style="font-size: 0.7rem;">
+                                                        No img
+                                                    </div>
+                                                }
+                                            </div>
+                                            <div class="ms-3">
+                                                <h6 class="fw-bold mb-1 text-uppercase text-truncate" style="max-width: 250px;" title="@item.Name">
+                                                    @item.Name
+                                                </h6>
+                                                <small class="text-muted">ID: #@item.Id</small>
+                                            </div>
+                                        </div>
+                                    </td>
+
+                                    <td>
+                                        <span class="badge bg-dark text-light border border-secondary rounded-0 px-3 py-2">
+                                            @(item.Category != null ? item.Category.Name : "Chưa phân loại")
+                                        </span>
+                                    </td>
+
+                                    <td class="text-end pe-4 text-warning fw-bold fs-5">
+                                        @item.Price.ToString("N0") <span class="fs-6 text-muted">đ</span>
+                                    </td>
+
+                                    <td>
+                                        <span class="badge @(item.Quantity > 0 ? "bg-success" : "bg-danger") rounded-0 px-3 py-2">
+                                            @(item.Quantity > 0 ? $"Còn {item.Quantity}" : "Hết hàng")
+                                        </span>
+                                    </td>
+
+                                    <td>
+                                        <div class="d-flex justify-content-center gap-2">
+                                            @* Thư viện ảnh *@
+                                            <a asp-area="Admin" asp-controller="ProductImage" asp-action="Index" asp-route-id="@item.Id"
+                                               class="btn btn-outline-info btn-sm rounded-0 border-secondary px-3" title="Thư viện ảnh">
+                                                <i class="bi bi-images"></i>
+                                            </a>
+                                            @* Sửa *@
+                                            <a asp-area="Admin" asp-controller="Product" asp-action="Edit" asp-route-id="@item.Id"
+                                               class="btn btn-outline-warning btn-sm rounded-0 border-secondary px-3" title="Sửa">
+                                                <i class="bi bi-pencil-square"></i>
+                                            </a>
+                                            @* Xóa (Có thêm xác nhận JS) *@
+                                            <a asp-area="Admin" asp-controller="Product" asp-action="Delete" asp-route-id="@item.Id"
+                                               class="btn btn-outline-danger btn-sm rounded-0 border-secondary px-3"
+                                               onclick="return confirm('Ông chủ chắc chắn muốn xóa sản phẩm này không?')" title="Xóa">
+                                                <i class="bi bi-trash-fill"></i>
+                                            </a>
+                                        </div>
+                                    </td>
+                                </tr>
+                            }
+                        }
+                        else
+                        {
+                            <tr>
+                                <td colspan="5" class="py-5 text-muted border-0">
+                                    <i class="bi bi-inbox fs-1 d-block mb-3"></i>
+                                    <h5>Chưa có sản phẩm nào trong kho.</h5>
+                                    <p class="mb-0">Hãy bấm nút "Thêm Mới" để bắt đầu bán hàng nhé!</p>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .custom-table > :not(caption) > * > * {
+        background-color: transparent !important;
+        border-bottom-color: #2c2c2c !important;
+    }
+
+    .table-hover tbody tr:hover td {
+        background-color: rgba(255, 255, 255, 0.03) !important;
+    }
+</style>

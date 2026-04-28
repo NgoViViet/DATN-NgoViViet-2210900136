@@ -1,0 +1,134 @@
+﻿@model VietGangzWeb.Models.Product
+
+@{
+    ViewData["Title"] = "Chỉnh sửa Sản phẩm";
+    Layout = "~/Areas/Admin/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container-fluid pt-4 px-4">
+    <div class="row">
+        <div class="col-md-10 mx-auto">
+            <div class="card bg-dark text-white border-secondary shadow-lg rounded-0">
+
+                <div class="card-header border-secondary bg-black py-3 d-flex justify-content-between align-items-center">
+                    <h4 class="mb-0 text-uppercase text-danger fw-bold">
+                        <i class="bi bi-pencil-square me-2"></i> Chỉnh sửa Sản phẩm
+                    </h4>
+                    <span class="text-muted">ID: #@Model.Id</span>
+                </div>
+
+                <div class="card-body p-4">
+                    <form asp-action="Edit" method="post" enctype="multipart/form-data">
+                        <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+                        @* Quan trọng: Phải có Hidden ID để giữ định danh sản phẩm *@
+                        <input type="hidden" asp-for="Id" />
+                        <input type="hidden" asp-for="ImageUrl" />
+                        <input type="hidden" asp-for="Slug" />
+                        <input type="hidden" asp-for="CreatedAt" />
+
+                        <div class="row">
+                            <div class="col-md-7">
+                                @* TÊN SẢN PHẨM *@
+                                <div class="mb-3">
+                                    <label asp-for="Name" class="form-label text-muted text-uppercase small fw-bold">Tên sản phẩm</label>
+                                    <input asp-for="Name" class="form-control bg-black text-white border-secondary rounded-0 py-2" required />
+                                    <span asp-validation-for="Name" class="text-danger small"></span>
+                                </div>
+
+                                @* GIÁ & GIẢM GIÁ *@
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label asp-for="Price" class="form-label text-muted text-uppercase small fw-bold">Giá gốc (VNĐ)</label>
+                                        <input asp-for="Price" type="number" class="form-control bg-black text-white border-secondary rounded-0 py-2" required />
+                                        <span asp-validation-for="Price" class="text-danger small"></span>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label asp-for="Discount" class="form-label text-danger text-uppercase small fw-bold">Giảm giá (%)</label>
+                                        <div class="input-group">
+                                            <input asp-for="Discount" type="number" class="form-control bg-black text-white border-secondary rounded-0 py-2" min="0" max="100" />
+                                            <span class="input-group-text bg-danger border-danger text-white rounded-0">%</span>
+                                        </div>
+                                        <span asp-validation-for="Discount" class="text-danger small"></span>
+                                    </div>
+                                </div>
+
+                                @* SỐ LƯỢNG & DANH MỤC *@
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label asp-for="Quantity" class="form-label text-muted text-uppercase small fw-bold">Số lượng kho</label>
+                                        <input asp-for="Quantity" type="number" class="form-control bg-black text-white border-secondary rounded-0 py-2" />
+                                        <span asp-validation-for="Quantity" class="text-danger small"></span>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label asp-for="CategoryId" class="form-label text-muted text-uppercase small fw-bold">Danh mục</label>
+                                        <select asp-for="CategoryId" class="form-select bg-black text-white border-secondary rounded-0 py-2" asp-items="ViewBag.CategoryId"></select>
+                                        <span asp-validation-for="CategoryId" class="text-danger small"></span>
+                                    </div>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label asp-for="Description" class="form-label text-muted text-uppercase small fw-bold">Mô tả chi tiết</label>
+                                    <textarea asp-for="Description" class="form-control bg-black text-white border-secondary rounded-0" rows="5"></textarea>
+                                </div>
+
+                                @* ĐÃ THÊM: TRẠNG THÁI SẢN PHẨM *@
+                                <div class="mb-3">
+                                    <label asp-for="Status" class="form-label text-muted text-uppercase small fw-bold">Trạng Thái</label>
+                                    <select asp-for="Status" class="form-select bg-black text-white border-secondary rounded-0 py-2">
+                                        <option value="1">Hiển Thị Trên Web</option>
+                                        <option value="0">Tạm Ẩn</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            @* CỘT HÌNH ẢNH *@
+                            <div class="col-md-5">
+                                <div class="card bg-black border-secondary rounded-0 h-100 p-4 text-center">
+                                    <label class="form-label text-muted text-uppercase small fw-bold d-block mb-3">Hình ảnh hiện tại</label>
+
+                                    <div class="mb-3 border border-secondary d-flex align-items-center justify-content-center bg-dark" style="height: 280px; overflow: hidden;">
+                                        <img id="previewImage" src="@(string.IsNullOrEmpty(Model.ImageUrl) ? "https://via.placeholder.com/300x300" : Model.ImageUrl)"
+                                             class="img-fluid w-100 h-100" style="object-fit: cover;" alt="Preview" />
+                                    </div>
+
+                                    <div class="mb-3 text-start">
+                                        <label class="btn btn-outline-danger w-100 rounded-0 fw-bold">
+                                            <i class="bi bi-image me-2"></i> THAY ĐỔI ẢNH MỚI
+                                            <input type="file" name="imageFile" class="d-none" accept="image/*" onchange="previewFile(this)" />
+                                        </label>
+                                        <small class="text-muted d-block mt-2 text-center"><i>Bỏ trống nếu muốn giữ nguyên ảnh cũ.</i></small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <hr class="border-secondary my-4">
+
+                        <div class="d-flex justify-content-end gap-2 pb-2">
+                            <a asp-action="Index" class="btn btn-outline-secondary rounded-0 px-4 fw-bold">QUAY LẠI</a>
+                            <button type="submit" class="btn btn-danger rounded-0 px-5 fw-bold text-uppercase">
+                                <i class="bi bi-save me-2"></i> Cập Nhật Thay Đổi
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        function previewFile(input) {
+            var file = input.files[0];
+            if (file) {
+                var reader = new FileReader();
+                reader.onload = function (e) {
+                    document.getElementById('previewImage').src = e.target.result;
+                };
+                reader.readAsDataURL(file);
+            }
+        }
+    </script>
+}

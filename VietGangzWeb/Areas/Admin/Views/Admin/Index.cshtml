@@ -1,0 +1,201 @@
+﻿@model VietGangzWeb.Models.DashboardViewModel
+
+@{
+    ViewData["Title"] = "Bảng điều khiển Admin";
+}
+
+@* Nhúng thư viện Bootstrap Icons *@
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+<div class="container-fluid py-4 bg-black text-white" style="min-height: 100vh;">
+
+    @* --- TIÊU ĐỀ --- *@
+    <div class="d-flex justify-content-between align-items-center mb-4 border-bottom border-secondary pb-3">
+        <h2 class="fw-bold text-uppercase mb-0">
+            <i class="bi bi-speedometer2 me-2 text-danger"></i> Quản trị VietGangz
+        </h2>
+        <div class="text-end">
+            <span class="text-muted d-block small">Hệ thống báo cáo thời gian thực</span>
+            <span class="badge bg-danger">@DateTime.Now.ToString("dd/MM/yyyy HH:mm")</span>
+        </div>
+    </div>
+
+    @* --- CÁC THẺ THỐNG KÊ NHANH --- *@
+    <div class="row g-4 mb-5">
+        @* Doanh thu tổng - ĐÃ ĐỒNG BỘ MÀU SẮC *@
+        <div class="col-md-3">
+            <div class="card bg-dark border-secondary border-start border-5 rounded-0 shadow-lg h-100 transition-hover">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                            <h6 class="text-muted text-uppercase fw-bold small mb-2">Doanh thu tổng</h6>
+                            <h3 class="fw-bold mb-0 text-white">@Model.TotalRevenue.ToString("N0") đ</h3>
+                        </div>
+                        <i class="bi bi-currency-dollar fs-1 opacity-25"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        @* Tổng đơn hàng *@
+        <div class="col-md-3">
+            <div class="card bg-dark border-secondary border-start border-5 rounded-0 shadow-lg h-100 transition-hover">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                            <h6 class="text-muted text-uppercase fw-bold small mb-2">Đơn hàng</h6>
+                            <h3 class="fw-bold mb-0 text-white">@Model.TotalOrders</h3>
+                        </div>
+                        <i class="bi bi-cart-check fs-1 opacity-25"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        @* Tổng sản phẩm *@
+        <div class="col-md-3">
+            <div class="card bg-dark border-secondary border-start border-5 rounded-0 shadow-lg h-100 transition-hover">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                            <h6 class="text-muted text-uppercase fw-bold small mb-2">Sản phẩm</h6>
+                            <h3 class="fw-bold mb-0 text-white">@Model.TotalProducts</h3>
+                        </div>
+                        <i class="bi bi-box-seam fs-1 opacity-25"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        @* Tổng khách hàng *@
+        <div class="col-md-3">
+            <div class="card bg-dark border-secondary border-start border-5 rounded-0 shadow-lg h-100 transition-hover">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                            <h6 class="text-muted text-uppercase fw-bold small mb-2">Khách hàng</h6>
+                            <h3 class="fw-bold mb-0 text-white">@Model.TotalUsers</h3>
+                        </div>
+                        <i class="bi bi-people fs-1 opacity-25"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    @* --- KHU VỰC BIỂU ĐỒ --- *@
+    <div class="card border-0 shadow-lg rounded-0 bg-dark p-4">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h5 class="fw-bold text-uppercase mb-0 text-white">
+                <i class="bi bi-graph-up-arrow me-2 text-danger"></i> Doanh thu 7 ngày gần nhất
+            </h5>
+            <div class="dropdown">
+                <button class="btn btn-sm btn-outline-secondary dropdown-toggle rounded-0" type="button" data-bs-toggle="dropdown">
+                    Xuất báo cáo
+                </button>
+                <ul class="dropdown-menu dropdown-menu-dark rounded-0">
+                    <li><a class="dropdown-item" href="#">Tải PDF</a></li>
+                    <li><a class="dropdown-item" href="#">Xuất Excel</a></li>
+                </ul>
+            </div>
+        </div>
+        <div style="height: 400px; width: 100%;">
+            <canvas id="revenueChart"></canvas>
+        </div>
+    </div>
+</div>
+
+@* Nhúng thư viện Chart.js từ CDN *@
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const ctx = document.getElementById('revenueChart').getContext('2d');
+
+        // Lấy dữ liệu từ Model truyền qua
+        const labels = @Json.Serialize(Model.Labels);
+        const data = @Json.Serialize(Model.Revenues);
+
+        new Chart(ctx, {
+            type: 'line',
+            data: {
+                labels: labels,
+                datasets: [{
+                    label: 'Doanh thu (VNĐ)',
+                    data: data,
+                    borderColor: '#dc3545', // Đỏ VietGangz
+                    backgroundColor: 'rgba(220, 53, 69, 0.1)',
+                    borderWidth: 4,
+                    pointBackgroundColor: '#dc3545',
+                    pointBorderColor: '#fff',
+                    pointRadius: 5,
+                    pointHoverRadius: 8,
+                    fill: true,
+                    tension: 0.4 // Làm đường cong mượt mà
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        labels: {
+                            color: '#888',
+                            font: { weight: 'bold' }
+                        }
+                    },
+                    tooltip: {
+                        backgroundColor: '#1a1a1a',
+                        titleColor: '#fff',
+                        bodyColor: '#dc3545',
+                        cornerRadius: 0,
+                        padding: 12
+                    }
+                },
+                scales: {
+                    x: {
+                        grid: { color: 'rgba(255, 255, 255, 0.05)' },
+                        ticks: { color: '#888' }
+                    },
+                    y: {
+                        beginAtZero: true,
+                        grid: { color: 'rgba(255, 255, 255, 0.05)' },
+                        ticks: {
+                            color: '#888',
+                            callback: function (value) {
+                                return value.toLocaleString('vi-VN') + ' đ';
+                            }
+                        }
+                    }
+                }
+            }
+        });
+    });
+</script>
+
+<style>
+    .transition-hover {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+        .transition-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(220, 53, 69, 0.2) !important;
+        }
+    /* Tùy chỉnh thanh cuộn cho dashboard */
+    ::-webkit-scrollbar {
+        width: 8px;
+    }
+
+    ::-webkit-scrollbar-track {
+        background: #000;
+    }
+
+    ::-webkit-scrollbar-thumb {
+        background: #333;
+    }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #dc3545;
+        }
+</style>

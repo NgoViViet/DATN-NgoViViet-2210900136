@@ -1,0 +1,49 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="BCrypt.Net-Next" Version="4.1.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="8.0.25" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="8.0.25">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.VisualStudio.Web.CodeGeneration.Design" Version="8.0.23" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Areas\Admin\Data\" />
+    <Folder Include="Areas\Admin\Models\" />
+    <Folder Include="Migrations\" />
+    <Folder Include="Views\Admin\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="wwwroot\images\products\anh 1.png" />
+    <None Include="wwwroot\images\products\anh 10.png" />
+    <None Include="wwwroot\images\products\anh 11.png" />
+    <None Include="wwwroot\images\products\anh 12.png" />
+    <None Include="wwwroot\images\products\anh 13.png" />
+    <None Include="wwwroot\images\products\anh 14.png" />
+    <None Include="wwwroot\images\products\anh 15.png" />
+    <None Include="wwwroot\images\products\anh 16.png" />
+    <None Include="wwwroot\images\products\anh 17.png" />
+    <None Include="wwwroot\images\products\anh 2.png" />
+    <None Include="wwwroot\images\products\anh 3.png" />
+    <None Include="wwwroot\images\products\anh 4.png" />
+    <None Include="wwwroot\images\products\anh 5.png" />
+    <None Include="wwwroot\images\products\anh 6.png" />
+    <None Include="wwwroot\images\products\anh 7.png" />
+    <None Include="wwwroot\images\products\anh 8.png" />
+    <None Include="wwwroot\images\products\anh 9.png" />
+    <None Include="wwwroot\images\products\anh bia.jpg" />
+    <None Include="wwwroot\images\products\ao 1.png" />
+    <None Include="wwwroot\images\products\QR.png" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,48 @@
+﻿@{
+    ViewData["Title"] = "Đăng ký tài khoản";
+}
+
+<div class="container py-5 my-5">
+    <div class="row justify-content-center">
+        <div class="col-md-5">
+            <div class="card bg-dark text-white border-secondary shadow-lg rounded-0">
+                <div class="card-body p-5">
+                    <h2 class="fw-bold text-center mb-4 text-uppercase">Tạo Tài Khoản</h2>
+
+                    @if (ViewBag.Error != null)
+                    {
+                        <div class="alert alert-danger rounded-0 fw-bold">@ViewBag.Error</div>
+                    }
+
+                    <form asp-action="Register" method="post">
+                        <div class="mb-3">
+                            <label class="form-label text-muted small text-uppercase fw-bold">Họ và Tên</label>
+                            <input type="text" name="fullName" class="form-control bg-transparent text-white border-secondary rounded-0" required />
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label text-muted small text-uppercase fw-bold">Số điện thoại</label>
+                            <input type="tel" name="phoneNumber" class="form-control bg-transparent text-white border-secondary rounded-0" required />
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label text-muted small text-uppercase fw-bold">Email</label>
+                            <input type="email" name="email" class="form-control bg-transparent text-white border-secondary rounded-0" required />
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label text-muted small text-uppercase fw-bold">Mật khẩu</label>
+                            <input type="password" name="password" class="form-control bg-transparent text-white border-secondary rounded-0" required />
+                        </div>
+                        <div class="mb-4">
+                            <label class="form-label text-muted small text-uppercase fw-bold">Xác nhận mật khẩu</label>
+                            <input type="password" name="confirmPassword" class="form-control bg-transparent text-white border-secondary rounded-0" required />
+                        </div>
+                        <button type="submit" class="btn btn-danger w-100 fw-bold rounded-0 py-2 fs-5">ĐĂNG KÝ NGAY</button>
+                    </form>
+
+                    <p class="text-center text-muted mt-4 mb-0">
+                        Đã có tài khoản? <a asp-action="Login" class="text-danger text-decoration-none fw-bold">Đăng nhập</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

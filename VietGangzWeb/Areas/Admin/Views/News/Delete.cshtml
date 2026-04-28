@@ -1,0 +1,30 @@
+﻿@model VietGangzWeb.Models.News
+@{
+    ViewData["Title"] = "Xác nhận xóa tin tức";
+    Layout = "~/Areas/Admin/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container-fluid px-4">
+    <h2 class="mt-4 text-white">XÁC NHẬN XÓA BÀI VIẾT</h2>
+    <div class="alert alert-danger">
+        <h4>Ông chủ có chắc chắn muốn xóa bài viết này không?</h4>
+        <p>Hành động này không thể hoàn tác và ảnh của bài viết cũng sẽ bị xóa khỏi server.</p>
+    </div>
+
+    <div class="card bg-dark text-white border-danger mb-4">
+        <div class="card-body">
+            <dl class="row">
+                <dt class="col-sm-2">Tiêu đề:</dt>
+                <dd class="col-sm-10">@Model.Title</dd>
+                <dt class="col-sm-2">Ảnh:</dt>
+                <dd class="col-sm-10"><img src="@Model.ImageUrl" width="150" /></dd>
+            </dl>
+
+            <form asp-action="Delete">
+                <input type="hidden" asp-for="Id" />
+                <button type="submit" class="btn btn-danger btn-lg px-5">XÓA NGAY</button>
+                <a asp-action="Index" class="btn btn-secondary btn-lg">QUAY LẠI</a>
+            </form>
+        </div>
+    </div>
+</div>

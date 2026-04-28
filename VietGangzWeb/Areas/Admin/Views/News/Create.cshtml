@@ -1,0 +1,93 @@
+﻿@model VietGangzWeb.Models.News
+@{
+    ViewData["Title"] = "Thêm tin tức mới";
+    Layout = "~/Areas/Admin/Views/Shared/_Layout.cshtml";
+}
+
+<style>
+    /* FIX LỖI CHỮ TÀNG HÌNH: Ép ô soạn thảo luôn hiện chữ đen trên nền trắng */
+    .note-editable {
+        background-color: #ffffff !important;
+        color: #000000 !important;
+        min-height: 400px;
+    }
+    /* Đảm bảo tiêu đề các nhãn (label) luôn trắng trên nền tối của Admin */
+    label {
+        color: #ffffff;
+        font-weight: bold;
+        margin-bottom: 5px;
+    }
+</style>
+
+<div class="container-fluid px-4">
+    <h2 class="mt-4 text-white">ĐĂNG TIN TỨC MỚI</h2>
+    <ol class="breadcrumb mb-4">
+        <li class="breadcrumb-item"><a asp-action="Index">Quản lý tin tức</a></li>
+        <li class="breadcrumb-item active">Thêm mới</li>
+    </ol>
+
+    <div class="card bg-dark text-white mb-4">
+        <div class="card-body">
+            <form asp-action="Create" method="post" enctype="multipart/form-data">
+                <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+                <div class="form-group mb-3">
+                    <label asp-for="Title"></label>
+                    <input asp-for="Title" class="form-control" placeholder="Nhập tiêu đề tin tức..." required />
+                    <span asp-validation-for="Title" class="text-danger"></span>
+                </div>
+
+                <div class="form-group mb-3">
+                    <label asp-for="Summary"></label>
+                    <textarea asp-for="Summary" class="form-control" rows="3" placeholder="Viết một đoạn ngắn tóm tắt tin tức..."></textarea>
+                    <span asp-validation-for="Summary" class="text-danger"></span>
+                </div>
+
+                <div class="form-group mb-3">
+                    <label>Ảnh đại diện tin tức</label>
+                    <input type="file" name="imageFile" class="form-control" accept="image/*" required />
+                    <small class="text-muted">Nên chọn ảnh tỉ lệ 16:9 để hiển thị đẹp nhất.</small>
+                </div>
+
+                <div class="form-group mb-3">
+                    <label asp-for="Content"></label>
+                    <textarea asp-for="Content" id="summernote" class="form-control"></textarea>
+                    <span asp-validation-for="Content" class="text-danger"></span>
+                </div>
+
+                <div class="mt-4">
+                    <button type="submit" class="btn btn-danger btn-lg px-5">Đăng bài ngay</button>
+                    <a asp-action="Index" class="btn btn-secondary btn-lg px-5">Quay lại</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <link href="https://cdn.jsdelivr.net/npm/summernote@0.8.18/dist/summernote-lite.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/summernote@0.8.18/dist/summernote-lite.min.js"></script>
+
+    <script>
+        $(document).ready(function () {
+            $('#summernote').summernote({
+                placeholder: 'Viết nội dung tin tức chi tiết ở đây...',
+                tabsize: 2,
+                height: 400,
+                toolbar: [
+                    ['style', ['style']],
+                    ['font', ['bold', 'underline', 'clear']],
+                    ['color', ['color']],
+                    ['para', ['ul', 'ol', 'paragraph']],
+                    ['table', ['table']],
+                    ['insert', ['link', 'picture', 'video']],
+                    ['view', ['fullscreen', 'codeview', 'help']]
+                ]
+            });
+        });
+    </script>
+
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

@@ -1,0 +1,159 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - VietGangz Store</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+    <style>
+        body {
+            background-color: #f8f9fa;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .navbar-brand {
+            font-weight: 900;
+            font-size: 1.8rem;
+            letter-spacing: 2px;
+        }
+
+        .nav-link {
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            margin-right: 15px;
+        }
+
+            .nav-link:hover {
+                color: #ff4757 !important;
+            }
+
+        .footer-dark {
+            background-color: #222;
+            color: #ccc;
+            padding: 50px 0 20px;
+            margin-top: 50px;
+        }
+
+        .cart-badge {
+            font-size: 0.65rem;
+            padding: 0.35em 0.5em;
+            transform: translate(20%, -20%) !important;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm py-3">
+            <div class="container">
+                <a class="navbar-brand text-white" href="/">VIETGANGZ</a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="mainMenu">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0 ms-4">
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="/">Trang chủ</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" asp-controller="Home" asp-action="AllProducts">Sản phẩm</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" asp-controller="Home" asp-action="About">Giới thiệu</a>
+                        </li>
+                        @* --- NÚT TIN TỨC ĐÃ CÓ Ở ĐÂY --- *@
+                        <li class="nav-item">
+                            <a class="nav-link text-white" asp-controller="Home" asp-action="News">Tin tức</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" asp-controller="Home" asp-action="Partner">Đối tác</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" asp-controller="Home" asp-action="Contact">Liên hệ</a>
+                        </li>
+                    </ul>
+
+                    <div class="d-flex align-items-center">
+                        @* GIỎ HÀNG *@
+                        <a asp-controller="Cart" asp-action="Index" class="text-white text-decoration-none me-4 position-relative">
+                            <i class="bi bi-cart3 fs-5"></i>
+                            @await Component.InvokeAsync("Cart")
+                        </a>
+
+                        @* USER DROPDOWN *@
+                        @if (User.Identity != null && User.Identity.IsAuthenticated)
+                        {
+                            <div class="dropdown">
+                                <a class="btn btn-outline-light btn-sm fw-bold dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    <i class="bi bi-person-circle me-1"></i> @User.Identity.Name
+                                </a>
+                                <ul class="dropdown-menu dropdown-menu-end dropdown-menu-dark mt-2 rounded-0 shadow">
+                                    @if (User.IsInRole("Admin"))
+                                    {
+                                        <li><a class="dropdown-item text-warning fw-bold" asp-area="Admin" asp-controller="Product" asp-action="Index">Trang Quản Trị</a></li>
+                                        <li><hr class="dropdown-divider"></li>
+                                    }
+
+                                    <li><a class="dropdown-item" asp-controller="Auth" asp-action="Profile">Thông tin cá nhân</a></li>
+
+                                    <li><a class="dropdown-item" asp-controller="Order" asp-action="History">Lịch sử đơn hàng</a></li>
+
+                                    <li><hr class="dropdown-divider"></li>
+                                    <li><a class="dropdown-item text-danger fw-bold" asp-controller="Auth" asp-action="Logout">Đăng xuất</a></li>
+                                </ul>
+                            </div>
+                        }
+                        else
+                        {
+                            <a asp-controller="Auth" asp-action="Login" class="btn btn-outline-light btn-sm fw-bold me-2">Đăng nhập</a>
+                            <a asp-controller="Auth" asp-action="Register" class="btn btn-danger btn-sm fw-bold">Đăng ký</a>
+                        }
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main role="main" class="pb-3">
+        @RenderBody()
+    </main>
+
+    <footer class="footer-dark text-center text-md-start">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h4 class="text-white fw-bold">VIETGANGZ STORE</h4>
+                    <p>Thương hiệu thời trang đường phố hàng đầu Việt Nam. Chất lượng làm nên đẳng cấp.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5 class="text-white">Chính sách</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-decoration-none text-muted">Chính sách đổi trả</a></li>
+                        <li><a href="#" class="text-decoration-none text-muted">Hướng dẫn chọn size</a></li>
+                        <li><a href="#" class="text-decoration-none text-muted">Bảo mật thông tin</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5 class="text-white">Kết nối</h5>
+                    <p><i class="bi bi-telephone-fill"></i> Hotline: 0987.654.321</p>
+                    <p><i class="bi bi-geo-alt-fill"></i> Hà Nội, Việt Nam</p>
+                </div>
+            </div>
+            <hr class="border-secondary" />
+            <div class="text-center pb-3">
+                &copy; 2026 - VietGangzWeb - Designed with passion
+            </div>
+        </div>
+    </footer>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

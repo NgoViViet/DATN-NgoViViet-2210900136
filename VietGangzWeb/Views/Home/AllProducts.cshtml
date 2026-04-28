@@ -1,0 +1,163 @@
+﻿@model IEnumerable<VietGangzWeb.Models.Product>
+
+@{
+    ViewData["Title"] = "Tất cả sản phẩm";
+}
+
+<div class="container py-5">
+    <div class="row">
+        @* --- KHU VỰC BỘ LỌC BÊN TRÁI --- *@
+        <div class="col-md-3 mb-4">
+            <h4 class="fw-bold mb-4 text-uppercase">Bộ Lọc</h4>
+
+            <form asp-controller="Home" asp-action="AllProducts" method="get" class="mb-4">
+                <div class="input-group">
+                    <input type="text" name="searchString" value="@ViewBag.CurrentSearch" class="form-control border-dark" placeholder="Tìm sản phẩm...">
+                    <button class="btn btn-dark" type="submit"><i class="bi bi-search"></i></button>
+                </div>
+            </form>
+
+            <div class="card border-0 shadow-sm">
+                <div class="card-header bg-dark text-white fw-bold text-uppercase">
+                    Danh mục sản phẩm
+                </div>
+                <ul class="list-group list-group-flush">
+                    <a asp-controller="Home" asp-action="AllProducts"
+                       class="list-group-item list-group-item-action @(ViewBag.CurrentCategory == null ? "active bg-danger border-danger" : "")">
+                        Tất cả
+                    </a>
+
+                    @if (ViewBag.Categories != null)
+                    {
+                        foreach (var cat in ViewBag.Categories)
+                        {
+                            <a asp-controller="Home" asp-action="AllProducts" asp-route-categoryId="@cat.Id" asp-route-searchString="@ViewBag.CurrentSearch"
+                               class="list-group-item list-group-item-action @(ViewBag.CurrentCategory == cat.Id ? "active bg-danger border-danger" : "")">
+                                @cat.Name
+                            </a>
+                        }
+                    }
+                </ul>
+            </div>
+        </div>
+
+        @* --- KHU VỰC DANH SÁCH SẢN PHẨM BÊN PHẢI --- *@
+        <div class="col-md-9">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h2 class="fw-bold m-0 text-uppercase">
+                    @(ViewBag.CurrentSearch != null ? $"Kết quả cho '{ViewBag.CurrentSearch}'" : "TẤT CẢ SẢN PHẨM")
+                </h2>
+                <span class="text-muted">Hiển thị @Model.Count() sản phẩm</span>
+            </div>
+
+            <div class="row row-cols-1 row-cols-md-3 g-4">
+                @if (Model != null && Model.Any())
+                {
+                    foreach (var item in Model)
+                    {
+                        <div class="col">
+                            <div class="card h-100 border-0 shadow-sm product-card position-relative">
+
+                                @* --- HIỂN THỊ BADGE GIẢM GIÁ --- *@
+                                @if (item.Discount > 0)
+                                {
+                                    <div class="position-absolute top-0 start-0 m-3" style="z-index: 10;">
+                                        <span class="badge bg-danger rounded-0 fw-bold shadow" style="font-size: 0.9rem; padding: 8px 12px;">
+                                            -@item.Discount%
+                                        </span>
+                                    </div>
+                                }
+
+                                @* HÌNH ẢNH SẢN PHẨM *@
+                                <a asp-controller="Home" asp-action="Details" asp-route-id="@item.Id" class="overflow-hidden">
+                                    <img src="@(!string.IsNullOrEmpty(item.ImageUrl) ? item.ImageUrl : "/images/no-image.jpg")"
+                                         class="card-img-top rounded-0 transition-img" alt="@item.Name" style="height: 300px; object-fit: cover;">
+                                </a>
+
+                                <div class="card-body text-center d-flex flex-column">
+                                    <p class="text-danger small fw-bold mb-1">@item.Category?.Name</p>
+
+                                    <h5 class="card-title fw-bold mb-3 flex-grow-1">
+                                        <a asp-controller="Home" asp-action="Details" asp-route-id="@item.Id" class="text-dark text-decoration-none hover-danger">
+                                            @item.Name
+                                        </a>
+                                    </h5>
+
+                                    @* --- ĐÃ FIX LOGIC HIỂN THỊ GIÁ TRỊ GIẢM GIÁ --- *@
+                                    <p class="card-text fw-bold fs-5 mb-0">
+                                        @if (item.Discount > 0)
+                                        {
+                                            @* Tính giá sau khi giảm *@
+                                            var discountedPrice = item.Price * (decimal)(1 - (double)item.Discount / 100);
+                                            <span class="text-danger">@discountedPrice.ToString("N0") ₫</span>
+                                            <span class="text-muted text-decoration-line-through ms-2" style="font-size: 0.9rem;">@item.Price.ToString("N0") ₫</span>
+                                        }
+                                        else
+                                        {
+                                            <span class="text-dark">@item.Price.ToString("N0") ₫</span>
+                                        }
+                                    </p>
+                                </div>
+
+                                <div class="card-footer bg-white border-0 text-center pb-3 pt-0">
+                                    <a asp-controller="Home" asp-action="Details" asp-route-id="@item.Id" class="btn btn-outline-dark w-100 fw-bold rounded-0 transition-btn mt-2">
+                                        XEM CHI TIẾT
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    }
+                }
+                else
+                {
+                    <div class="col-12 text-center py-5">
+                        <i class="bi bi-box-seam fs-1 text-muted mb-3 d-block"></i>
+                        <h4 class="text-muted">Không tìm thấy sản phẩm nào!</h4>
+                        <a asp-controller="Home" asp-action="AllProducts" class="btn btn-danger mt-3 rounded-0 fw-bold">Xóa bộ lọc</a>
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    /* Hiệu ứng đưa chuột vào card sản phẩm */
+    .product-card {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+        }
+
+    /* Hiệu ứng zoom nhẹ ảnh khi hover */
+    .transition-img {
+        transition: transform 0.5s ease;
+    }
+
+    .product-card:hover .transition-img {
+        transform: scale(1.05);
+    }
+
+    /* Hiệu ứng màu đỏ chữ khi đưa chuột vào tên sản phẩm */
+    .hover-danger {
+        transition: color 0.2s ease;
+    }
+
+        .hover-danger:hover {
+            color: #dc3545 !important;
+        }
+
+    /* Hiệu ứng cho nút bấm */
+    .transition-btn {
+        transition: all 0.3s ease;
+    }
+
+        .transition-btn:hover {
+            background-color: #dc3545;
+            border-color: #dc3545;
+            color: white;
+        }
+</style>

@@ -1,0 +1,25 @@
+﻿@model int
+
+@if (Model > 0)
+{
+    <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger cart-badge">
+        @Model
+    </span>
+}
+else
+{
+    <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-secondary cart-badge">
+        0
+    </span>
+}
+
+<style>
+    /* CSS bổ trợ để badge không bị lệch và trông xịn hơn */
+    .cart-badge {
+        font-size: 0.65rem;
+        padding: 0.35em 0.5em;
+        /* Đảm bảo số nằm đè lên góc icon giỏ hàng */
+        transform: translate(-30%, -30%) !important;
+        border: 2px solid #212529; /* Tạo viền đen nhỏ để nổi bật trên nền tối */
+    }
+</style>

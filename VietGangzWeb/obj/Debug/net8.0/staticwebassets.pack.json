@@ -1,0 +1,481 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\VietGangzWeb.bundle.scp.css",
+      "PackagePath": "staticwebassets\\VietGangzWeb.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\images\\products\\0684eda0-b82d-4976-a76d-f8d8cd468d95_anh 10.png",
+      "PackagePath": "staticwebassets\\images\\products\\0684eda0-b82d-4976-a76d-f8d8cd468d95_anh 10.png"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\images\\products\\069a6982-9708-4b94-8646-4b6278cc6042_anh 3.png",
+      "PackagePath": "staticwebassets\\images\\products\\069a6982-9708-4b94-8646-4b6278cc6042_anh 3.png"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\images\\products\\109353d1-4061-4ea2-8fc1-c0d9a64580d7_anh 15.png",
+      "PackagePath": "staticwebassets\\images\\products\\109353d1-4061-4ea2-8fc1-c0d9a64580d7_anh 15.png"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\images\\products\\1d84e1c6-43bf-4654-85e4-17f6c0112795_anh 11.png",
+      "PackagePath": "staticwebassets\\images\\products\\1d84e1c6-43bf-4654-85e4-17f6c0112795_anh 11.png"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\images\\products\\3fb98303-dbf0-4d25-bbf9-62580e8c3848_ao 1.png",
+      "PackagePath": "staticwebassets\\images\\products\\3fb98303-dbf0-4d25-bbf9-62580e8c3848_ao 1.png"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\images\\products\\459e2e13-d176-40ff-917d-a9b4e4067bd0_anh 12.png",
+      "PackagePath": "staticwebassets\\images\\products\\459e2e13-d176-40ff-917d-a9b4e4067bd0_anh 12.png"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\images\\products\\5the.png",
+      "PackagePath": "staticwebassets\\images\\products\\5the.png"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\images\\products\\6c999093-f548-426e-ab28-8a106cc09db4_anh 16.png",
+      "PackagePath": "staticwebassets\\images\\products\\6c999093-f548-426e-ab28-8a106cc09db4_anh 16.png"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\images\\products\\79d7ded9-6156-4db8-9a8f-0bb50d46ed9c_anh 8.png",
+      "PackagePath": "staticwebassets\\images\\products\\79d7ded9-6156-4db8-9a8f-0bb50d46ed9c_anh 8.png"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\images\\products\\8596d0ba-79c3-44be-bea7-5025494d9a6c_anh 13.png",
+      "PackagePath": "staticwebassets\\images\\products\\8596d0ba-79c3-44be-bea7-5025494d9a6c_anh 13.png"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\images\\products\\8c039cbd-a83e-4471-ad41-6c485c847105_anh 1.png",
+      "PackagePath": "staticwebassets\\images\\products\\8c039cbd-a83e-4471-ad41-6c485c847105_anh 1.png"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\images\\products\\BAD.png",
+      "PackagePath": "staticwebassets\\images\\products\\BAD.png"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\images\\products\\Dirty.png",
+      "PackagePath": "staticwebassets\\images\\products\\Dirty.png"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\images\\products\\MI.png",
+      "PackagePath": "staticwebassets\\images\\products\\MI.png"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\images\\products\\NowSG.png",
+      "PackagePath": "staticwebassets\\images\\products\\NowSG.png"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\images\\products\\QR.png",
+      "PackagePath": "staticwebassets\\images\\products\\QR.png"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\images\\products\\a2c5def0-f00d-4e96-a7bf-efa3af566d5d_anh 14.png",
+      "PackagePath": "staticwebassets\\images\\products\\a2c5def0-f00d-4e96-a7bf-efa3af566d5d_anh 14.png"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\images\\products\\anh 1.png",
+      "PackagePath": "staticwebassets\\images\\products\\anh 1.png"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\images\\products\\anh 10.png",
+      "PackagePath": "staticwebassets\\images\\products\\anh 10.png"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\images\\products\\anh 11.png",
+      "PackagePath": "staticwebassets\\images\\products\\anh 11.png"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\images\\products\\anh 12.png",
+      "PackagePath": "staticwebassets\\images\\products\\anh 12.png"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\images\\products\\anh 13.png",
+      "PackagePath": "staticwebassets\\images\\products\\anh 13.png"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\images\\products\\anh 14.png",
+      "PackagePath": "staticwebassets\\images\\products\\anh 14.png"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\images\\products\\anh 15.png",
+      "PackagePath": "staticwebassets\\images\\products\\anh 15.png"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\images\\products\\anh 16.png",
+      "PackagePath": "staticwebassets\\images\\products\\anh 16.png"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\images\\products\\anh 17.png",
+      "PackagePath": "staticwebassets\\images\\products\\anh 17.png"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\images\\products\\anh 19.png",
+      "PackagePath": "staticwebassets\\images\\products\\anh 19.png"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\images\\products\\anh 2.png",
+      "PackagePath": "staticwebassets\\images\\products\\anh 2.png"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\images\\products\\anh 20.png",
+      "PackagePath": "staticwebassets\\images\\products\\anh 20.png"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\images\\products\\anh 21.png",
+      "PackagePath": "staticwebassets\\images\\products\\anh 21.png"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\images\\products\\anh 22 .png",
+      "PackagePath": "staticwebassets\\images\\products\\anh 22 .png"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\images\\products\\anh 3.png",
+      "PackagePath": "staticwebassets\\images\\products\\anh 3.png"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\images\\products\\anh 4.png",
+      "PackagePath": "staticwebassets\\images\\products\\anh 4.png"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\images\\products\\anh 5.png",
+      "PackagePath": "staticwebassets\\images\\products\\anh 5.png"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\images\\products\\anh 6.png",
+      "PackagePath": "staticwebassets\\images\\products\\anh 6.png"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\images\\products\\anh 7.png",
+      "PackagePath": "staticwebassets\\images\\products\\anh 7.png"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\images\\products\\anh 8.png",
+      "PackagePath": "staticwebassets\\images\\products\\anh 8.png"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\images\\products\\anh 9.png",
+      "PackagePath": "staticwebassets\\images\\products\\anh 9.png"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\images\\products\\anh bia.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\anh bia.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\images\\products\\ao 1.png",
+      "PackagePath": "staticwebassets\\images\\products\\ao 1.png"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\images\\products\\ao_vietgangz.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\ao_vietgangz.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\images\\products\\c3af2aec-97f8-48d5-b896-89acb7eca62d_anh 15.png",
+      "PackagePath": "staticwebassets\\images\\products\\c3af2aec-97f8-48d5-b896-89acb7eca62d_anh 15.png"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\images\\products\\d36cb635-fb90-4aec-bc1e-abb10661882a_a2c5def0-f00d-4e96-a7bf-efa3af566d5d_anh 14.png",
+      "PackagePath": "staticwebassets\\images\\products\\d36cb635-fb90-4aec-bc1e-abb10661882a_a2c5def0-f00d-4e96-a7bf-efa3af566d5d_anh 14.png"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\images\\products\\d516fad0-d9fe-4889-abd5-905c0c31b08c_anh 4.png",
+      "PackagePath": "staticwebassets\\images\\products\\d516fad0-d9fe-4889-abd5-905c0c31b08c_anh 4.png"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\images\\products\\dbfe798f-e0ab-4598-937f-3df8409f3c0e_3fb98303-dbf0-4d25-bbf9-62580e8c3848_ao 1.png",
+      "PackagePath": "staticwebassets\\images\\products\\dbfe798f-e0ab-4598-937f-3df8409f3c0e_3fb98303-dbf0-4d25-bbf9-62580e8c3848_ao 1.png"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\images\\products\\e903e361-aa79-4b16-8e38-d3f3452cbd5e_anh 9.png",
+      "PackagePath": "staticwebassets\\images\\products\\e903e361-aa79-4b16-8e38-d3f3452cbd5e_anh 9.png"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\images\\products\\f46074b2-e661-4b1a-a011-d4c8c2a11106_anh 13.png",
+      "PackagePath": "staticwebassets\\images\\products\\f46074b2-e661-4b1a-a011-d4c8c2a11106_anh 13.png"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\images\\products\\ảnh 18.png",
+      "PackagePath": "staticwebassets\\images\\products\\ảnh 18.png"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\images\\products\\ảnh tin tức.png",
+      "PackagePath": "staticwebassets\\images\\products\\ảnh tin tức.png"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\uploads\\2f4f8bf3-8119-476a-ae8b-114bcaa050b1.png",
+      "PackagePath": "staticwebassets\\uploads\\2f4f8bf3-8119-476a-ae8b-114bcaa050b1.png"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\uploads\\7d0df002-e89c-4b18-be0b-cfee11fe9fd3.png",
+      "PackagePath": "staticwebassets\\uploads\\7d0df002-e89c-4b18-be0b-cfee11fe9fd3.png"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\uploads\\8c40ee60-5c40-4dc5-9987-0c07ebc73a76.png",
+      "PackagePath": "staticwebassets\\uploads\\8c40ee60-5c40-4dc5-9987-0c07ebc73a76.png"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\uploads\\fd67073a-81fd-433f-ada2-cd297766b60c.png",
+      "PackagePath": "staticwebassets\\uploads\\fd67073a-81fd-433f-ada2-cd297766b60c.png"
+    },
+    {
+      "Id": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\uploads\\news\\06b8a9b5-7419-46d4-8ff0-2ec02b16b913.png",
+      "PackagePath": "staticwebassets\\uploads\\news\\06b8a9b5-7419-46d4-8ff0-2ec02b16b913.png"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.VietGangzWeb.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.VietGangzWeb.props",
+      "PackagePath": "build\\VietGangzWeb.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.VietGangzWeb.props",
+      "PackagePath": "buildMultiTargeting\\VietGangzWeb.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.VietGangzWeb.props",
+      "PackagePath": "buildTransitive\\VietGangzWeb.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

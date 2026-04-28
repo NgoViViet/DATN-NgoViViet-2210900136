@@ -1,0 +1,258 @@
+﻿@model IEnumerable<VietGangzWeb.Models.Product>
+
+@{
+    ViewData["Title"] = "Trang chủ";
+}
+
+@* --- PHẦN THÔNG BÁO ĐẶT HÀNG THÀNH CÔNG --- *@
+@if (TempData["OrderSuccess"] != null)
+{
+    <div class="alert alert-success alert-dismissible fade show rounded-0 border-0 bg-success text-white py-4 text-center mb-0 shadow-lg" role="alert" style="z-index: 1050; position: relative;">
+        <div class="container">
+            <h4 class="fw-bold mb-1 text-uppercase">
+                <i class="bi bi-check-circle-fill me-2"></i> @TempData["OrderSuccess"]
+            </h4>
+            <p class="mb-0 opacity-75">Hệ thống đã ghi nhận đơn hàng của bạn. VietGangz sẽ sớm liên hệ!</p>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+    </div>
+}
+
+@* =================================================================
+   BANNER HERO CÓ CHỮ VÀ NÚT PHỦ LÊN TRÊN ẢNH
+================================================================= *@
+<div class="container-fluid p-0 mb-5 bg-black position-relative">
+    <img src="~/images/products/anh bia.jpg" class="w-100" alt="VietGangz Banner" style="object-fit: cover; min-height: 450px;" />
+
+    <div class="position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-7 col-lg-6">
+                    <p class="text-white fw-bold mb-2 text-uppercase" style="letter-spacing: 1px; font-size: 0.9rem; text-shadow: 1px 1px 3px rgba(0,0,0,0.8);">
+                        Bộ sưu tập Xuân - Hè 2026
+                    </p>
+                    <h1 class="text-white fw-bold mb-4" style="font-size: 4rem; line-height: 1.1; text-shadow: 2px 2px 8px rgba(0,0,0,0.8);">
+                        Nhận giảm<br>giá tới 40%
+                    </h1>
+                    <a href="#san-pham" class="btn btn-danger rounded-0 px-4 py-2 fw-bold text-uppercase border-0 shadow" style="background-color: #ff4d4f; letter-spacing: 0.5px;">
+                        MUA NGAY
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@* =================================================================
+   KHU VỰC 1: SẢN PHẨM NỔI BẬT (Kèm bộ lọc)
+================================================================= *@
+<div class="container mb-5" id="san-pham" style="scroll-margin-top: 100px;">
+    <div class="d-flex justify-content-between align-items-end mb-3 border-bottom border-danger border-3 pb-2">
+        <h2 class="fw-bold text-uppercase mb-0">Sản phẩm nổi bật</h2>
+        <a href="/Home/AllProducts" class="text-decoration-none text-danger fw-bold text-nowrap">
+            Xem tất cả <i class="bi bi-arrow-right"></i>
+        </a>
+    </div>
+
+    <div class="d-flex flex-wrap gap-2 mb-4 justify-content-start">
+        <a asp-action="Index"
+           class="btn filter-btn @(ViewBag.CurrentCategory == null ? "btn-danger" : "btn-outline-dark") rounded-pill px-4 fw-bold text-uppercase shadow-sm transition-all" style="font-size: 0.85rem;">
+            Tất Cả
+        </a>
+
+        @if (ViewBag.Categories != null)
+        {
+            foreach (var cat in (IEnumerable<VietGangzWeb.Models.Category>)ViewBag.Categories)
+            {
+                <a asp-action="Index" asp-route-categoryId="@cat.Id"
+                   class="btn filter-btn @(ViewBag.CurrentCategory == cat.Id ? "btn-danger" : "btn-outline-dark") rounded-pill px-4 fw-bold text-uppercase shadow-sm transition-all" style="font-size: 0.85rem;">
+                    @cat.Name
+                </a>
+            }
+        }
+    </div>
+
+    <div class="row g-4" id="product-list-container">
+        @if (Model != null && Model.Any())
+        {
+            foreach (var item in Model)
+            {
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="card h-100 bg-dark text-white border-secondary shadow-sm product-card">
+                        <div class="position-relative overflow-hidden">
+                            @if (item.Discount > 0)
+                            {
+                                <span class="badge bg-danger position-absolute top-0 start-0 m-2 rounded-0 fw-bold shadow" style="z-index: 5; font-size: 0.85rem; padding: 6px 10px;">
+                                    -@item.Discount%
+                                </span>
+                            }
+                            <a href="/Home/Details/@item.Id">
+                                @if (item.ProductImages != null && item.ProductImages.Any())
+                                {
+                                    <img src="@item.ProductImages.FirstOrDefault().ImageUrl" class="card-img-top bg-black" alt="@item.Name" style="height: 280px; object-fit: cover;">
+                                }
+                                else if (!string.IsNullOrEmpty(item.ImageUrl))
+                                {
+                                    <img src="@item.ImageUrl" class="card-img-top bg-black" alt="@item.Name" style="height: 280px; object-fit: cover;">
+                                }
+                                else
+                                {
+                                    <img src="https://via.placeholder.com/300x400/1a1a1a/ff0000?text=VietGangz" class="card-img-top bg-black" alt="No image" style="height: 280px; object-fit: cover;">
+                                }
+                            </a>
+                        </div>
+                        <div class="card-body d-flex flex-column text-center mt-2 pb-1">
+                            <small class="text-danger fw-bold mb-1 text-uppercase">@(item.Category?.Name ?? "VietGangz")</small>
+                            <h6 class="card-title text-truncate fw-bold mb-2" title="@item.Name">
+                                <a href="/Home/Details/@item.Id" class="text-decoration-none text-white">@item.Name</a>
+                            </h6>
+                            <div class="mt-auto">
+                                @if (item.Discount > 0)
+                                {
+                                    <small class="text-muted text-decoration-line-through d-block mb-1" style="font-size: 0.85rem;">
+                                        @item.Price.ToString("N0") đ
+                                    </small>
+                                    <h5 class="text-danger fw-bold fs-5 mb-0">
+                                        @((item.Price * (decimal)(1 - (double)item.Discount / 100)).ToString("N0")) đ
+                                    </h5>
+                                }
+                                else
+                                {
+                                    <h5 class="text-white fw-bold fs-5 mb-0 mt-3">@item.Price.ToString("N0") đ</h5>
+                                }
+                            </div>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 text-center pb-3 pt-2">
+                            <a href="/Home/Details/@item.Id" class="btn btn-outline-light w-100 fw-bold rounded-0">XEM CHI TIẾT</a>
+                        </div>
+                    </div>
+                </div>
+            }
+        }
+        else
+        {
+            <div class="col-12 text-center py-5">
+                <i class="bi bi-box-seam fs-1 text-muted mb-3 d-block"></i>
+                <h5 class="text-muted">Không tìm thấy sản phẩm nào trong danh mục này.</h5>
+            </div>
+        }
+    </div>
+</div>
+
+@* =================================================================
+   KHU VỰC 2: SẢN PHẨM ĐANG SALE MẠNH (MỚI THÊM)
+================================================================= *@
+@if (ViewBag.SaleProducts != null && ((IEnumerable<VietGangzWeb.Models.Product>)ViewBag.SaleProducts).Any())
+{
+    <div class="container mb-5 pt-4">
+        <div class="d-flex justify-content-between align-items-end mb-4 border-bottom border-danger border-3 pb-2">
+            <h2 class="fw-bold text-uppercase mb-0 text-danger">
+                <i class="bi bi-fire"></i> Săn Deal Cháy Máy
+            </h2>
+            <a href="/Home/AllProducts" class="text-decoration-none text-danger fw-bold text-nowrap">
+                Xem tất cả deal <i class="bi bi-arrow-right"></i>
+            </a>
+        </div>
+
+        <div class="row g-4">
+            @foreach (var item in (IEnumerable<VietGangzWeb.Models.Product>)ViewBag.SaleProducts)
+            {
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="card h-100 bg-dark text-white border-danger shadow-sm product-card" style="border-width: 2px;">
+                        <div class="position-relative overflow-hidden">
+                            @* NHÃN SALE ĐỎ CHÓT *@
+                            <span class="badge bg-danger position-absolute top-0 start-0 m-2 rounded-0 fw-bold shadow-lg" style="z-index: 5; font-size: 1rem; padding: 8px 12px;">
+                                -@item.Discount%
+                            </span>
+
+                            <a href="/Home/Details/@item.Id">
+                                @if (item.ProductImages != null && item.ProductImages.Any())
+                                {
+                                    <img src="@item.ProductImages.FirstOrDefault().ImageUrl" class="card-img-top bg-black" alt="@item.Name" style="height: 280px; object-fit: cover;">
+                                }
+                                else if (!string.IsNullOrEmpty(item.ImageUrl))
+                                {
+                                    <img src="@item.ImageUrl" class="card-img-top bg-black" alt="@item.Name" style="height: 280px; object-fit: cover;">
+                                }
+                                else
+                                {
+                                    <img src="https://via.placeholder.com/300x400/1a1a1a/ff0000?text=VietGangz" class="card-img-top bg-black" alt="No image" style="height: 280px; object-fit: cover;">
+                                }
+                            </a>
+                        </div>
+                        <div class="card-body d-flex flex-column text-center mt-2 pb-1">
+                            <small class="text-danger fw-bold mb-1 text-uppercase">@(item.Category?.Name ?? "VietGangz")</small>
+                            <h6 class="card-title text-truncate fw-bold mb-2" title="@item.Name">
+                                <a href="/Home/Details/@item.Id" class="text-decoration-none text-white">@item.Name</a>
+                            </h6>
+                            <div class="mt-auto">
+                                <small class="text-muted text-decoration-line-through d-block mb-1" style="font-size: 0.85rem;">
+                                    @item.Price.ToString("N0") đ
+                                </small>
+                                <h5 class="text-danger fw-bold fs-5 mb-0">
+                                    @((item.Price * (decimal)(1 - (double)item.Discount / 100)).ToString("N0")) đ
+                                </h5>
+                            </div>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 text-center pb-3 pt-2">
+                            <a href="/Home/Details/@item.Id" class="btn btn-danger w-100 fw-bold rounded-0 text-uppercase">MUA NGAY CHỚ LỠ</a>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+}
+
+<style>
+    .product-card {
+        transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+        border-radius: 0px;
+    }
+
+        .product-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 25px rgba(220, 53, 69, 0.15) !important;
+            border-color: #dc3545 !important;
+        }
+
+    .transition-all {
+        transition: all 0.2s ease-in-out;
+    }
+
+    .alert {
+        animation: slideDown 0.5s ease-out;
+    }
+
+    @@keyframes slideDown {
+        from {
+            transform: translateY(-100%);
+        }
+
+        to {
+            transform: translateY(0);
+        }
+    }
+</style>
+
+@section Scripts {
+    <script>
+        $(document).ready(function () {
+            $(document).on('click', '.filter-btn', function (e) {
+                e.preventDefault();
+                var url = $(this).attr('href');
+
+                $('.filter-btn').removeClass('btn-danger').addClass('btn-outline-dark');
+                $(this).removeClass('btn-outline-dark').addClass('btn-danger');
+
+                $('#product-list-container').fadeTo(200, 0.3, function () {
+                    $('#product-list-container').load(url + ' #product-list-container > *', function () {
+                        $('#product-list-container').fadeTo(200, 1);
+                    });
+                });
+
+                window.history.pushState(null, '', url);
+            });
+        });
+    </script>
+}

@@ -1,0 +1,1240 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ad\\Desktop\\DNTN\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\views\\home\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\views\\home\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\areas\\admin\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\areas\\admin\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\areas\\admin\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\areas\\admin\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\areas\\admin\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\areas\\admin\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\models\\dashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\models\\dashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\areas\\admin\\controllers\\partnercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\areas\\admin\\controllers\\partnercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\areas\\admin\\controllers\\newscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\areas\\admin\\controllers\\newscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\areas\\admin\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\areas\\admin\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\areas\\admin\\controllers\\contactcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\areas\\admin\\controllers\\contactcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\areas\\admin\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\areas\\admin\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\areas\\admin\\controllers\\productimagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\areas\\admin\\controllers\\productimagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\areas\\admin\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\areas\\admin\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\areas\\admin\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\areas\\admin\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\models\\userprofileviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\models\\userprofileviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\areas\\admin\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\areas\\admin\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\areas\\admin\\views\\partner\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\areas\\admin\\views\\partner\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\models\\partner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\models\\partner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\areas\\admin\\views\\news\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\areas\\admin\\views\\news\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\areas\\admin\\views\\news\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\areas\\admin\\views\\news\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\views\\home\\news.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\views\\home\\news.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\areas\\admin\\views\\news\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\areas\\admin\\views\\news\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\areas\\admin\\views\\news\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\areas\\admin\\views\\news\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\models\\news.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\models\\news.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Migrations\\20260427110516_FinalizeAllTablesV3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:VietGangzWeb\\Migrations\\20260427110516_FinalizeAllTablesV3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\models\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\models\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Migrations\\20260427104348_AddNewsAndContactTables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:VietGangzWeb\\Migrations\\20260427104348_AddNewsAndContactTables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Migrations\\20260427103422_AddNewsTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:VietGangzWeb\\Migrations\\20260427103422_AddNewsTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\areas\\admin\\views\\contact\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\areas\\admin\\views\\contact\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\models\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\models\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\views\\home\\allproducts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\views\\home\\allproducts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\areas\\admin\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\areas\\admin\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\views\\home\\partner.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\views\\home\\partner.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\wwwroot\\images\\products\\\u1EA3nh 18.png||{58961B49-13E0-48C0-9258-13CBC4D40279}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\wwwroot\\images\\products\\\u1EA3nh 18.png||{58961B49-13E0-48C0-9258-13CBC4D40279}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\views\\auth\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\views\\auth\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\areas\\admin\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\areas\\admin\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\models\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\models\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\models\\orderdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\models\\orderdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\views\\checkout\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\views\\checkout\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\areas\\admin\\views\\order\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\areas\\admin\\views\\order\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\areas\\admin\\views\\order\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\areas\\admin\\views\\order\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\controllers\\checkoutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\controllers\\checkoutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\viewcomponents\\cartviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\viewcomponents\\cartviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\views\\shared\\components\\cart\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\views\\shared\\components\\cart\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\views\\checkout\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\views\\checkout\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\areas\\admin\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\areas\\admin\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\views\\auth\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\views\\auth\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\areas\\admin\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\areas\\admin\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Migrations\\20260418171859_UpdateProductImageUrl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:VietGangzWeb\\Migrations\\20260418171859_UpdateProductImageUrl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\migrations\\20260427162125_updateorderschema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\migrations\\20260427162125_updateorderschema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\migrations\\20260427150704_seedadminaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\migrations\\20260427150704_seedadminaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\migrations\\20260427134049_addpartnertable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\migrations\\20260427134049_addpartnertable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|c:\\users\\ad\\desktop\\dntn\\vietgangzweb\\migrations\\20260427112942_rebuilddatabasefinal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC9505D7-8AE5-4491-847A-C5ACB5B2DCF4}|VietGangzWeb\\VietGangzWeb.csproj|solutionrelative:vietgangzweb\\migrations\\20260427112942_rebuilddatabasefinal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Areas\\Admin\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "VietGangzWeb\\Areas\\Admin\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAmwDYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T16:05:17.758Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Areas\\Admin\\Controllers\\OrderController.cs",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "VietGangzWeb\\Areas\\Admin\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAI4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T19:28:02.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PartnerController.cs",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Controllers\\PartnerController.cs",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Areas\\Admin\\Controllers\\PartnerController.cs",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Controllers\\PartnerController.cs",
+              "RelativeToolTip": "VietGangzWeb\\Areas\\Admin\\Controllers\\PartnerController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T13:21:44.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Views\\Admin\\Index.cshtml",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Areas\\Admin\\Views\\Admin\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Views\\Admin\\Index.cshtml",
+              "RelativeToolTip": "VietGangzWeb\\Areas\\Admin\\Views\\Admin\\Index.cshtml",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAAAB0AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-22T12:21:11.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "VietGangzWeb\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-20T14:59:15.88Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Views\\Home\\Details.cshtml",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Views\\Home\\Details.cshtml",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Views\\Home\\Details.cshtml",
+              "RelativeToolTip": "VietGangzWeb\\Views\\Home\\Details.cshtml",
+              "ViewState": "AgIAAI0AAAAAAAAAAAAYwJ8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-20T15:41:00.951Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "20260427162125_UpdateOrderSchema.cs",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Migrations\\20260427162125_UpdateOrderSchema.cs",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Migrations\\20260427162125_UpdateOrderSchema.cs",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Migrations\\20260427162125_UpdateOrderSchema.cs",
+              "RelativeToolTip": "VietGangzWeb\\Migrations\\20260427162125_UpdateOrderSchema.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T16:21:25.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "NewsController.cs",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Controllers\\NewsController.cs",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Areas\\Admin\\Controllers\\NewsController.cs",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Controllers\\NewsController.cs",
+              "RelativeToolTip": "VietGangzWeb\\Areas\\Admin\\Controllers\\NewsController.cs",
+              "ViewState": "AgIAAJIAAAAAAAAAAAAmwKcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T12:03:18.923Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DashboardViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Models\\DashboardViewModel.cs",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Models\\DashboardViewModel.cs",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Models\\DashboardViewModel.cs",
+              "RelativeToolTip": "VietGangzWeb\\Models\\DashboardViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T12:11:55.131Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Models\\Order.cs",
+              "RelativeToolTip": "VietGangzWeb\\Models\\Order.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAuwCgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T18:18:27.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Areas\\Admin\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "VietGangzWeb\\Areas\\Admin\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T09:09:52.495Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ContactController.cs",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Controllers\\ContactController.cs",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Areas\\Admin\\Controllers\\ContactController.cs",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Controllers\\ContactController.cs",
+              "RelativeToolTip": "VietGangzWeb\\Areas\\Admin\\Controllers\\ContactController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T11:39:09.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "VietGangzWeb\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T15:50:15.923Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ProductImageController.cs",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Controllers\\ProductImageController.cs",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Areas\\Admin\\Controllers\\ProductImageController.cs",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Controllers\\ProductImageController.cs",
+              "RelativeToolTip": "VietGangzWeb\\Areas\\Admin\\Controllers\\ProductImageController.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T15:49:53.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "VietGangzWeb\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAM8AAAAAAAAAAAAkwOoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T17:04:19.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UserProfileViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Models\\UserProfileViewModel.cs",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Models\\UserProfileViewModel.cs",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Models\\UserProfileViewModel.cs",
+              "RelativeToolTip": "VietGangzWeb\\Models\\UserProfileViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAgwCMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T17:46:50.467Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "20260427150704_SeedAdminAccount.cs",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Migrations\\20260427150704_SeedAdminAccount.cs",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Migrations\\20260427150704_SeedAdminAccount.cs",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Migrations\\20260427150704_SeedAdminAccount.cs",
+              "RelativeToolTip": "VietGangzWeb\\Migrations\\20260427150704_SeedAdminAccount.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T15:07:05.181Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "VietGangzWeb\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALUAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T17:09:22.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Program.cs",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Program.cs",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Program.cs",
+              "RelativeToolTip": "VietGangzWeb\\Program.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAAwEEAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T16:35:27.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Views\\User\\Index.cshtml",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Areas\\Admin\\Views\\User\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Views\\User\\Index.cshtml",
+              "RelativeToolTip": "VietGangzWeb\\Areas\\Admin\\Views\\User\\Index.cshtml",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAkwKwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-25T18:53:42.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Areas\\Admin\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Controllers\\UserController.cs",
+              "RelativeToolTip": "VietGangzWeb\\Areas\\Admin\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAA6wGgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T18:40:25.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "VietGangzWeb\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAL0AAAAAAAAAAADwv9YAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-20T15:28:31.014Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "VietGangzWeb\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-21T08:50:30.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "VietGangzWeb\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-21T08:35:49.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "VietGangzWeb\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAG0AAAAAAAAAAADwv4MAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-21T08:55:39.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "VietGangzWeb\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAADwvy8AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T18:25:53.624Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Views\\Partner\\Index.cshtml",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Areas\\Admin\\Views\\Partner\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Views\\Partner\\Index.cshtml",
+              "RelativeToolTip": "VietGangzWeb\\Areas\\Admin\\Views\\Partner\\Index.cshtml",
+              "ViewState": "AgIAABkAAAAAAAAAAADwvzIAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-27T13:45:33.799Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "20260427134049_AddPartnerTable.cs",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Migrations\\20260427134049_AddPartnerTable.cs",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Migrations\\20260427134049_AddPartnerTable.cs",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Migrations\\20260427134049_AddPartnerTable.cs",
+              "RelativeToolTip": "VietGangzWeb\\Migrations\\20260427134049_AddPartnerTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T13:40:49.285Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Views\\Auth\\Login.cshtml",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Views\\Auth\\Login.cshtml",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Views\\Auth\\Login.cshtml",
+              "RelativeToolTip": "VietGangzWeb\\Views\\Auth\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-20T15:19:33.086Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Partner.cs",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Models\\Partner.cs",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Models\\Partner.cs",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Models\\Partner.cs",
+              "RelativeToolTip": "VietGangzWeb\\Models\\Partner.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAQwB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T13:14:10.883Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Views\\News\\Delete.cshtml",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Areas\\Admin\\Views\\News\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Views\\News\\Delete.cshtml",
+              "RelativeToolTip": "VietGangzWeb\\Areas\\Admin\\Views\\News\\Delete.cshtml",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAmwB0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-27T13:09:34.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Views\\News\\Edit.cshtml",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Areas\\Admin\\Views\\News\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Views\\News\\Edit.cshtml",
+              "RelativeToolTip": "VietGangzWeb\\Areas\\Admin\\Views\\News\\Edit.cshtml",
+              "ViewState": "AgIAACsAAAAAAAAAAAAmwEAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-27T13:08:57.201Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Views\\News\\Create.cshtml",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Areas\\Admin\\Views\\News\\Create.cshtml",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Views\\News\\Create.cshtml",
+              "RelativeToolTip": "VietGangzWeb\\Areas\\Admin\\Views\\News\\Create.cshtml",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAmwFwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-27T12:04:53.113Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Views\\News\\Index.cshtml",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Areas\\Admin\\Views\\News\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Views\\News\\Index.cshtml",
+              "RelativeToolTip": "VietGangzWeb\\Areas\\Admin\\Views\\News\\Index.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAmwCcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-27T12:07:17.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "20260427112942_RebuildDatabaseFinal.cs",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Migrations\\20260427112942_RebuildDatabaseFinal.cs",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Migrations\\20260427112942_RebuildDatabaseFinal.cs",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Migrations\\20260427112942_RebuildDatabaseFinal.cs",
+              "RelativeToolTip": "VietGangzWeb\\Migrations\\20260427112942_RebuildDatabaseFinal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T11:29:42.346Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "VietGangzWeb\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAmwJoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T14:56:11.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "News.cshtml",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Views\\Home\\News.cshtml",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Views\\Home\\News.cshtml",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Views\\Home\\News.cshtml",
+              "RelativeToolTip": "VietGangzWeb\\Views\\Home\\News.cshtml",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAmwFUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-26T13:31:35.225Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "20260427110516_FinalizeAllTablesV3.cs",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Migrations\\20260427110516_FinalizeAllTablesV3.cs",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Migrations\\20260427110516_FinalizeAllTablesV3.cs",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Migrations\\20260427110516_FinalizeAllTablesV3.cs",
+              "RelativeToolTip": "VietGangzWeb\\Migrations\\20260427110516_FinalizeAllTablesV3.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T11:05:16.626Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Post.cs",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Models\\Post.cs",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Models\\Post.cs",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Models\\Post.cs",
+              "RelativeToolTip": "VietGangzWeb\\Models\\Post.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAkwBoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T11:03:58.269Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "20260427104348_AddNewsAndContactTables.cs",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Migrations\\20260427104348_AddNewsAndContactTables.cs",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Migrations\\20260427104348_AddNewsAndContactTables.cs",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Migrations\\20260427104348_AddNewsAndContactTables.cs",
+              "RelativeToolTip": "VietGangzWeb\\Migrations\\20260427104348_AddNewsAndContactTables.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T10:43:49.114Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\appsettings.json",
+              "RelativeDocumentMoniker": "VietGangzWeb\\appsettings.json",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\appsettings.json",
+              "RelativeToolTip": "VietGangzWeb\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-18T16:40:58.793Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "News.cs",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Models\\News.cs",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Models\\News.cs",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Models\\News.cs",
+              "RelativeToolTip": "VietGangzWeb\\Models\\News.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAYwCMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T10:33:38.24Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "20260427103422_AddNewsTable.cs",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Migrations\\20260427103422_AddNewsTable.cs",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Migrations\\20260427103422_AddNewsTable.cs",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Migrations\\20260427103422_AddNewsTable.cs",
+              "RelativeToolTip": "VietGangzWeb\\Migrations\\20260427103422_AddNewsTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T10:34:23.026Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Contact.cs",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Models\\Contact.cs",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Models\\Contact.cs",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Models\\Contact.cs",
+              "RelativeToolTip": "VietGangzWeb\\Models\\Contact.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T11:33:00.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Contact.cshtml",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Views\\Home\\Contact.cshtml",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Views\\Home\\Contact.cshtml",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Views\\Home\\Contact.cshtml",
+              "RelativeToolTip": "VietGangzWeb\\Views\\Home\\Contact.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-26T09:22:13.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "AllProducts.cshtml",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Views\\Home\\AllProducts.cshtml",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Views\\Home\\AllProducts.cshtml",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Views\\Home\\AllProducts.cshtml",
+              "RelativeToolTip": "VietGangzWeb\\Views\\Home\\AllProducts.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-23T06:36:34.055Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Views\\Contact\\Index.cshtml",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Areas\\Admin\\Views\\Contact\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Views\\Contact\\Index.cshtml",
+              "RelativeToolTip": "VietGangzWeb\\Areas\\Admin\\Views\\Contact\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-26T11:40:27.875Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "VietGangzWeb\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-20T19:16:52.739Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Views\\Product\\Edit.cshtml",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Areas\\Admin\\Views\\Product\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Views\\Product\\Edit.cshtml",
+              "RelativeToolTip": "VietGangzWeb\\Areas\\Admin\\Views\\Product\\Edit.cshtml",
+              "ViewState": "AgIAAG4AAAAAAAAAAADwv4UAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-18T17:10:24.364Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "VietGangzWeb\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAJMAAAAAAAAAAAAAAJ4AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-20T15:33:06.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Partner.cshtml",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Views\\Home\\Partner.cshtml",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Views\\Home\\Partner.cshtml",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Views\\Home\\Partner.cshtml",
+              "RelativeToolTip": "VietGangzWeb\\Views\\Home\\Partner.cshtml",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAAAFkAAAC2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-26T11:51:12.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "About.cshtml",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Views\\Home\\About.cshtml",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Views\\Home\\About.cshtml",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Views\\Home\\About.cshtml",
+              "RelativeToolTip": "VietGangzWeb\\Views\\Home\\About.cshtml",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAwwI4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-25T19:02:14.053Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "\u1EA3nh 18.png",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\images\\products\\\u1EA3nh 18.png",
+              "RelativeDocumentMoniker": "VietGangzWeb\\wwwroot\\images\\products\\\u1EA3nh 18.png",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\wwwroot\\images\\products\\\u1EA3nh 18.png",
+              "RelativeToolTip": "VietGangzWeb\\wwwroot\\images\\products\\\u1EA3nh 18.png",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-04-25T19:06:09.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Profile.cshtml",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Views\\Auth\\Profile.cshtml",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Views\\Auth\\Profile.cshtml",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Views\\Auth\\Profile.cshtml",
+              "RelativeToolTip": "VietGangzWeb\\Views\\Auth\\Profile.cshtml",
+              "ViewState": "AgIAAAMBAAAAAAAAAAAAAB4BAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-25T17:50:58.238Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "VietGangzWeb\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-20T19:19:47.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "VietGangzWeb\\Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAAADwAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-21T09:42:35.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "VietGangzWeb\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-23T09:41:08.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "Review.cs",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Models\\Review.cs",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Models\\Review.cs",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Models\\Review.cs",
+              "RelativeToolTip": "VietGangzWeb\\Models\\Review.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T11:30:50.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "OrderDetail.cs",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Models\\OrderDetail.cs",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Models\\OrderDetail.cs",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Models\\OrderDetail.cs",
+              "RelativeToolTip": "VietGangzWeb\\Models\\OrderDetail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T18:24:05.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Views\\Checkout\\Index.cshtml",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Views\\Checkout\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Views\\Checkout\\Index.cshtml",
+              "RelativeToolTip": "VietGangzWeb\\Views\\Checkout\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAI8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-20T18:39:23.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Views\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Views\\Cart\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Views\\Cart\\Index.cshtml",
+              "RelativeToolTip": "VietGangzWeb\\Views\\Cart\\Index.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-20T15:54:09.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "VietGangzWeb\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAwwDQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T12:14:52.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "_AdminLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Views\\Shared\\_AdminLayout.cshtml",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeToolTip": "VietGangzWeb\\Views\\Shared\\_AdminLayout.cshtml",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAQwJUAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-22T12:30:17.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Models\\Product.cs",
+              "RelativeToolTip": "VietGangzWeb\\Models\\Product.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAcwBsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T11:42:43.055Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Controllers\\CartController.cs",
+              "RelativeToolTip": "VietGangzWeb\\Controllers\\CartController.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAAAHkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T15:48:05.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Views\\Order\\Details.cshtml",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Areas\\Admin\\Views\\Order\\Details.cshtml",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Views\\Order\\Details.cshtml",
+              "RelativeToolTip": "VietGangzWeb\\Areas\\Admin\\Views\\Order\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-21T08:13:48.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Views\\Order\\Index.cshtml",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Areas\\Admin\\Views\\Order\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Views\\Order\\Index.cshtml",
+              "RelativeToolTip": "VietGangzWeb\\Areas\\Admin\\Views\\Order\\Index.cshtml",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAIwG0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-20T19:29:32.808Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "CheckoutController.cs",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Controllers\\CheckoutController.cs",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Controllers\\CheckoutController.cs",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Controllers\\CheckoutController.cs",
+              "RelativeToolTip": "VietGangzWeb\\Controllers\\CheckoutController.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAIwIMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T18:34:19.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Views\\Shared\\Components\\Cart\\Default.cshtml",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Views\\Shared\\Components\\Cart\\Default.cshtml",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Views\\Shared\\Components\\Cart\\Default.cshtml",
+              "RelativeToolTip": "VietGangzWeb\\Views\\Shared\\Components\\Cart\\Default.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-20T19:24:53.733Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "CartViewComponent.cs",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\ViewComponents\\CartViewComponent.cs",
+              "RelativeDocumentMoniker": "VietGangzWeb\\ViewComponents\\CartViewComponent.cs",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\ViewComponents\\CartViewComponent.cs",
+              "RelativeToolTip": "VietGangzWeb\\ViewComponents\\CartViewComponent.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T18:59:36.707Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "Success.cshtml",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Views\\Checkout\\Success.cshtml",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Views\\Checkout\\Success.cshtml",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Views\\Checkout\\Success.cshtml",
+              "RelativeToolTip": "VietGangzWeb\\Views\\Checkout\\Success.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-20T18:39:53.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Views\\Auth\\Register.cshtml",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Views\\Auth\\Register.cshtml",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Views\\Auth\\Register.cshtml",
+              "RelativeToolTip": "VietGangzWeb\\Views\\Auth\\Register.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAgwC8AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-20T15:19:08.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "RelativeToolTip": "VietGangzWeb\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAIwGgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-18T17:11:12.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Models\\CartItem.cs",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Models\\CartItem.cs",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Models\\CartItem.cs",
+              "RelativeToolTip": "VietGangzWeb\\Models\\CartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T15:47:19.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Views\\Category\\Index.cshtml",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Areas\\Admin\\Views\\Category\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Areas\\Admin\\Views\\Category\\Index.cshtml",
+              "RelativeToolTip": "VietGangzWeb\\Areas\\Admin\\Views\\Category\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-18T17:35:23.344Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "20260418171859_UpdateProductImageUrl.cs",
+              "DocumentMoniker": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Migrations\\20260418171859_UpdateProductImageUrl.cs",
+              "RelativeDocumentMoniker": "VietGangzWeb\\Migrations\\20260418171859_UpdateProductImageUrl.cs",
+              "ToolTip": "C:\\Users\\ad\\Desktop\\DNTN\\VietGangzWeb\\Migrations\\20260418171859_UpdateProductImageUrl.cs",
+              "RelativeToolTip": "VietGangzWeb\\Migrations\\20260418171859_UpdateProductImageUrl.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T17:18:59.419Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

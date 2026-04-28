@@ -1,0 +1,143 @@
+﻿@{
+    // Tiêu đề trang chuẩn
+    ViewData["Title"] = "Giới thiệu";
+}
+
+@* --- HERO BANNER --- *@
+<div class="container-fluid p-0 mb-5">
+    <div class="position-relative" style="height: 500px; overflow: hidden;">
+        <img src="~/images/products/anh 19.png"
+             class="w-100 h-100 shadow"
+             style="object-fit: cover; object-position: center;"
+             alt="VietGangz Hero Banner" />
+        <div class="position-absolute top-0 start-0 w-100 h-100" style="background: rgba(0,0,0,0.2);"></div>
+    </div>
+</div>
+
+<div class="container py-4">
+    @* ==========================================
+    PHẦN 1: THÀNH LẬP & PHÁT TRIỂN
+    ========================================== *@
+    <div class="row align-items-center mb-5 py-5 border-bottom border-secondary">
+        <div class="col-12 mb-5">
+            <h2 class="fw-bold text-uppercase border-start border-danger border-5 ps-3 display-6">
+                Thành lập & Phát triển
+            </h2>
+        </div>
+        <div class="col-md-6 mb-4 mb-md-0">
+            <div class="card border-0 shadow-lg overflow-hidden rounded-0">
+                <img src="~/images/products/anh 20.png" class="img-fluid" alt="VietGangz History" />
+            </div>
+        </div>
+        <div class="col-md-6 ps-md-5">
+            @* ĐÃ FIX: Tăng size tiêu đề phụ lên fs-4, căn lề dưới rộng hơn *@
+            <p class="fs-4 fw-bold text-dark mb-4">Kết nối cộng đồng Underground từ 2012</p>
+
+            @* ĐÃ FIX: Tăng size chữ nội dung lên fs-5, dãn cách dòng *@
+            <p class="fs-5 text-muted mb-4" style="line-height: 1.9; text-align: justify;">
+                VietGangz, nổi bật là VietGangz MC (Motorcycle Club), được thành lập từ năm 2012 với mục tiêu kết nối những người đam mê mô tô, văn hóa đường phố và hoạt động thiện nguyện.
+            </p>
+            <p class="fs-5 text-muted" style="line-height: 1.9; text-align: justify;">
+                Dưới sự dẫn dắt tinh thần của Đức "Tào Phớ" và phát triển thành chuỗi khu tổ hợp (Brotherhood), thương hiệu đại diện cho cộng đồng underground, thời trang, và phong cách sống mạnh mẽ.
+            </p>
+        </div>
+    </div>
+
+    @* ==========================================
+    PHẦN 2: TẦM NHÌN
+    ========================================== *@
+    <div class="row align-items-center mb-5 py-5 border-bottom border-secondary flex-column-reverse flex-md-row">
+        <div class="col-md-6 pe-md-5">
+            <h2 class="fw-bold text-uppercase border-start border-danger border-5 ps-3 display-6 mb-4 d-md-none">
+                Tầm nhìn
+            </h2>
+            @* ĐÃ FIX: Tăng size tiêu đề phụ lên fs-4 *@
+            <p class="fs-4 fw-bold text-dark mb-4">Thời trang tinh tế - Đẳng cấp đường phố</p>
+
+            @* ĐÃ FIX: Tăng size chữ nội dung lên fs-5 *@
+            <p class="fs-5 text-muted mb-4" style="line-height: 1.9; text-align: justify;">
+                Chúng tôi luôn hướng đến việc tạo ra các sản phẩm thời trang hiện đại và tinh tế. Với đội ngũ thiết kế sáng tạo và thợ may lành nghề, VietGangZ không chỉ mang đến sản phẩm chất lượng mà còn khẳng định phong cách ăn mặc đẳng cấp cho mỗi khách hàng.
+            </p>
+            <p class="fs-5 text-muted" style="line-height: 1.9; text-align: justify;">
+                Cả tập thể luôn nỗ lực không ngừng để chỉnh chu từ khâu thiết kế, sản xuất đến thi công. VietGangZ luôn hướng đến sự sáng tạo, thẩm mỹ và sự hài lòng của khách hàng là niềm tự hào nhất.
+            </p>
+        </div>
+        <div class="col-md-6 mb-4 mb-md-0">
+            <h2 class="fw-bold text-uppercase border-start border-danger border-5 ps-3 display-6 mb-5 d-none d-md-block">
+                Tầm nhìn
+            </h2>
+            <div class="card border-0 shadow-lg overflow-hidden rounded-0">
+                <img src="~/images/products/anh 21.png" class="img-fluid" alt="VietGangz Vision" />
+            </div>
+        </div>
+    </div>
+
+    @* ==========================================
+    PHẦN 3: SỨ MỆNH
+    ========================================== *@
+    <div class="mb-5 py-5">
+        <div class="col-12 mb-5">
+            <h2 class="fw-bold text-uppercase border-start border-danger border-5 ps-3 display-6">
+                Sứ mệnh
+            </h2>
+        </div>
+        <div class="row g-4">
+            @* Thẻ 1 *@
+            <div class="col-md-6">
+                <div class="card h-100 rounded-0 border-0 shadow-sm p-4 mission-card bg-light border-start border-danger border-4">
+                    <h4 class="fw-bold text-uppercase mb-3"><i class="bi bi-people-fill me-2 text-danger"></i> Với xã hội</h4>
+                    <p class="text-muted mb-0 fs-5" style="line-height: 1.8;">
+                        Đóng góp vào sự phát triển bền vững của ngành thời trang Việt Nam, lan tỏa giá trị gu ăn mặc và thoải mái đến cộng đồng.
+                    </p>
+                </div>
+            </div>
+
+            @* Thẻ 2 *@
+            <div class="col-md-6">
+                <div class="card h-100 rounded-0 border-0 shadow-sm p-4 mission-card bg-light border-start border-danger border-4">
+                    <h4 class="fw-bold text-uppercase mb-3"><i class="bi bi-person-badge-fill me-2 text-danger"></i> Với nhân viên</h4>
+                    <p class="text-muted mb-0 fs-5" style="line-height: 1.8;">
+                        Tạo môi trường làm việc chuyên nghiệp, năng động và nhiều cơ hội phát triển bản thân.
+                    </p>
+                </div>
+            </div>
+
+            @* Thẻ 3 *@
+            <div class="col-md-6">
+                <div class="card h-100 rounded-0 border-0 shadow-sm p-4 mission-card bg-light border-start border-danger border-4">
+                    <h4 class="fw-bold text-uppercase mb-3"><i class="bi bi-handshake-fill me-2 text-danger"></i> Với đối tác</h4>
+                    <p class="text-muted mb-0 fs-5" style="line-height: 1.8;">
+                        Xây dựng mối quan hệ bền vững, hợp tác cùng phát triển dựa trên tinh thần tôn trọng và minh bạch.
+                    </p>
+                </div>
+            </div>
+
+            @* Thẻ 4 *@
+            <div class="col-md-6">
+                <div class="card h-100 rounded-0 border-0 shadow-sm p-4 mission-card bg-light border-start border-danger border-4">
+                    <h4 class="fw-bold text-uppercase mb-3"><i class="bi bi-globe2 me-2 text-danger"></i> Với thị trường</h4>
+                    <p class="text-muted mb-0 fs-5" style="line-height: 1.8;">
+                        Cung cấp các sản phẩm chất lượng cao với giá trị thẩm mỹ và chất lượng phù hợp nhu cầu người tiêu dùng.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    /* Hiệu ứng hover được giữ nguyên */
+    .mission-card {
+        transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+    }
+
+        .mission-card:hover {
+            transform: scale(1.02);
+            background-color: #1a1a1a !important;
+            box-shadow: 0 15px 30px rgba(220, 53, 69, 0.2) !important;
+        }
+
+            .mission-card:hover h4, .mission-card:hover p {
+                color: #fff !important;
+            }
+</style>

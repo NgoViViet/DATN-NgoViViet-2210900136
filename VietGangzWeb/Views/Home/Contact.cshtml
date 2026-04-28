@@ -1,0 +1,80 @@
+﻿@{
+    ViewData["Title"] = "Liên hệ";
+}
+
+@* --- BANNER NGANG CHỮ VIETGANGZ --- *@
+<div class="container-fluid p-0 mb-5 bg-black">
+    <img src="~/images/products/anh 17.png" class="w-100" alt="VietGangz Contact Banner" style="object-fit: cover; max-height: 350px;" />
+</div>
+
+@* --- KHU VỰC FORM LIÊN HỆ --- *@
+<div class="container mb-5 pb-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-10">
+            @* Thẻ Card viền mỏng, đổ bóng nhẹ y như trong ảnh *@
+            <div class="card border-0 shadow-sm rounded-0" style="border: 1px solid #eaeaea !important;">
+                <div class="row g-0">
+
+                    @* CỘT TRÁI: LOGO NGỰA NỀN ĐEN *@
+                    <div class="col-md-5 bg-dark d-flex align-items-center justify-content-center p-4" style="background-color: #1a1a1a !important;">
+                        <img src="~/images/products/ảnh 18.png" class="img-fluid" alt="VietGangz Horse Club" style="max-width: 85%;" />
+                    </div>
+
+                    @* CỘT PHẢI: FORM ĐIỀN THÔNG TIN *@
+                    <div class="col-md-7 p-4 p-md-5 bg-white">
+                        <h4 class="fw-bold mb-4 text-uppercase text-dark">Liên hệ với chúng tôi</h4>
+
+                        @* ĐÃ THÊM: Hiển thị thông báo khi khách gửi thành công *@
+                        @if (TempData["Success"] != null)
+                        {
+                            <div class="alert alert-success rounded-0 mb-4 border-0 shadow-sm">
+                                <i class="bi bi-check-circle-fill me-2"></i> @TempData["Success"]
+                            </div>
+                        }
+
+                        @* ĐÃ FIX: Chuyển action thành asp-action để trỏ đúng vào Controller *@
+                        <form asp-controller="Home" asp-action="Contact" method="post">
+                            <div class="mb-3">
+                                @* ĐÃ THÊM: name="FullName" *@
+                                <input type="text" name="FullName" class="form-control rounded-0 contact-input p-2" placeholder="Họ tên" required>
+                            </div>
+                            <div class="mb-3">
+                                @* ĐÃ THÊM: name="Email" *@
+                                <input type="email" name="Email" class="form-control rounded-0 contact-input p-2" placeholder="Email" required>
+                            </div>
+                            <div class="mb-3">
+                                @* ĐÃ THÊM: name="Phone" *@
+                                <input type="tel" name="Phone" class="form-control rounded-0 contact-input p-2" placeholder="Số điện thoại" required>
+                            </div>
+                            <div class="mb-4">
+                                @* ĐÃ THÊM: name="Message" *@
+                                <textarea name="Message" class="form-control rounded-0 contact-input p-2" rows="5" placeholder="Nội dung" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-dark rounded-0 px-4 py-2 fw-bold bg-black border-0">GỬI</button>
+                        </form>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    /* CSS tùy chỉnh để các ô input có viền đen mỏng vuông vức y như trong ảnh thiết kế */
+    .contact-input {
+        border: 1px solid #333 !important;
+        box-shadow: none !important;
+        font-size: 0.95rem;
+    }
+
+        .contact-input:focus {
+            border-color: #000 !important;
+            border-width: 2px !important;
+            outline: 0;
+        }
+
+        .contact-input::placeholder {
+            color: #888;
+        }
+</style>

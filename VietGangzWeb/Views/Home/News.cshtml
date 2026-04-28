@@ -1,0 +1,86 @@
+﻿@model IEnumerable<VietGangzWeb.Models.News>
+
+@{
+    ViewData["Title"] = "Tin tức & Sự kiện - VietGangz Store";
+}
+
+@* --- BANNER NGANG (Giữ nguyên giao diện của ông) --- *@
+<div class="container-fluid p-0 mb-5 bg-black position-relative">
+    <img src="~/images/products/anh 22 .png" class="w-100" alt="VietGangz News Banner" style="object-fit: cover; max-height: 350px;" />
+    <div class="position-absolute top-50 start-50 translate-middle text-center w-100">
+        <h1 class="text-white fw-bold text-uppercase display-4" style="text-shadow: 2px 2px 8px rgba(0,0,0,0.8);">TIN TỨC & SỰ KIỆN</h1>
+    </div>
+</div>
+
+<div class="container mb-5 pb-5">
+    <div class="row mb-5">
+        <div class="col-12">
+            <h3 class="fw-bold text-uppercase border-start border-danger border-4 ps-3">
+                Bài viết mới nhất
+            </h3>
+        </div>
+    </div>
+
+    <div class="row g-4">
+        @if (Model != null && Model.Any())
+        {
+            @foreach (var item in Model)
+            {
+                @* --- BÀI VIẾT TỰ ĐỘNG TỪ DATABASE --- *@
+                <div class="col-md-4">
+                    <div class="card h-100 bg-dark text-white border-0 shadow-sm rounded-0 news-card">
+                        <div class="overflow-hidden">
+                            @* Lấy ảnh từ Database *@
+                            <img src="@item.ImageUrl" class="card-img-top rounded-0 news-img" alt="@item.Title" style="height: 250px; object-fit: cover;" />
+                        </div>
+                        <div class="card-body p-4 d-flex flex-column">
+                            @* Lấy ngày đăng từ Database *@
+                            <p class="text-danger small fw-bold mb-2">
+                                <i class="bi bi-calendar3 me-1"></i> @item.CreatedAt.ToString("dd/MM/yyyy")
+                            </p>
+                            @* Lấy Tiêu đề *@
+                            <h5 class="card-title fw-bold text-uppercase mb-3">@item.Title</h5>
+                            @* Lấy Tóm tắt *@
+                            <p class="card-text text-muted" style="line-height: 1.6;">
+                                @item.Summary
+                            </p>
+                            @* Đường dẫn đọc tiếp dựa trên Slug *@
+                            <a href="/Home/NewsDetail?slug=@item.Slug" class="btn btn-outline-light rounded-0 mt-auto align-self-start text-uppercase" style="font-size: 0.85rem;">
+                                Đọc tiếp <i class="bi bi-arrow-right ms-1"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            }
+        }
+        else
+        {
+            @* Trường hợp chưa có tin nào trong Database *@
+            <div class="col-12 text-center py-5">
+                <p class="text-muted fs-4">Đang cập nhật những tin tức mới nhất từ VietGangz...</p>
+            </div>
+        }
+    </div>
+</div>
+
+<style>
+    /* Giữ nguyên các hiệu ứng xịn xò của ông */
+    .news-card {
+        transition: all 0.3s ease;
+        border: 1px solid transparent !important;
+    }
+
+        .news-card:hover {
+            transform: translateY(-5px);
+            border-color: #dc3545 !important; /* Viền đỏ VietGangz */
+            box-shadow: 0 10px 20px rgba(0,0,0,0.5) !important;
+        }
+
+    .news-img {
+        transition: transform 0.5s ease;
+    }
+
+    .news-card:hover .news-img {
+        transform: scale(1.05); /* Zoom ảnh 5% */
+    }
+</style>
